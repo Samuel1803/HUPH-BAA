@@ -1,0 +1,20 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Steppers>
+	<Stepper MotorName="Lifter_Stepper1" AxisEnabled="true"  />
+	<Stepper MotorName="Lifter_Stepper2" AxisEnabled="true"  />
+	<Stepper MotorName="BypConv1_Strm1" AxisEnabled="true"  />
+	<Stepper MotorName="BypConv1_Strm2" AxisEnabled="true"  />
+	<Stepper MotorName="BypConv2_Strm1" AxisEnabled="true"  />
+	<Stepper MotorName="BypConv2_Strm2" AxisEnabled="true"  />
+	<Stepper MotorName="Shuttling_Stepper" AxisEnabled="true"  />
+	<Stepper MotorName="Spare_X18" AxisEnabled="true"  />
+	<Stepper MotorName="Conv2_Strm1" AxisEnabled="true"  />
+	<Stepper MotorName="Conv2_Strm2" AxisEnabled="true"  />
+	<Stepper MotorName="Conv1_Strm3" AxisEnabled="true"  />
+	<Stepper MotorName="Conv2_Strm3" AxisEnabled="true"  />
+	<Stepper MotorName="Conv1_Strm1" AxisEnabled="true"  />
+	<Stepper MotorName="Conv1_Strm2" AxisEnabled="true"  />
+	<Stepper MotorName="Lifter_Stepper3" AxisEnabled="true"  />
+	<Stepper MotorName="Lifter_Stepper4" AxisEnabled="true"  />
+</Steppers>
+

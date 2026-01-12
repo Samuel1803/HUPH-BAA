@@ -1,0 +1,214 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>CylinderHelperLib</name>
+    </assembly>
+    <members>
+        <member name="T:CylinderHelperLib.CylinderProperties">
+            <summary>
+            Properties configuration for a pneumatic cylinder.
+            </summary>
+        </member>
+        <member name="P:CylinderHelperLib.CylinderProperties.valve_type">
+            <summary>
+            valve type of the cylinder 
+            </summary>
+        </member>
+        <member name="P:CylinderHelperLib.CylinderProperties.cylinder_name">
+            <summary>
+            Name of the cylinder for identification.
+            </summary>
+        </member>
+        <member name="P:CylinderHelperLib.CylinderProperties.sense_Extend">
+            <summary>
+            Input number for the extend sensor.
+            </summary>
+        </member>
+        <member name="P:CylinderHelperLib.CylinderProperties.sense_Retract">
+            <summary>
+            Input number for the retract sensor.
+            </summary>
+        </member>
+        <member name="P:CylinderHelperLib.CylinderProperties.valve_Extend">
+            <summary>
+            Output number to activate the extend valve.
+            </summary>
+        </member>
+        <member name="P:CylinderHelperLib.CylinderProperties.valve_Retract">
+            <summary>
+            Output number to activate the retract valve.
+            </summary>
+        </member>
+        <member name="P:CylinderHelperLib.CylinderProperties.sense_Extend_input_address">
+            <summary>
+            Digital input address string for UI display - extend sensor.
+            </summary>
+        </member>
+        <member name="P:CylinderHelperLib.CylinderProperties.sense_Retract_input_address">
+            <summary>
+            Digital input address string for UI display - retract sensor.
+            </summary>
+        </member>
+        <member name="P:CylinderHelperLib.CylinderProperties.valve_Extend_output_address">
+            <summary>
+            Digital output address string for UI display - extend valve.
+            </summary>
+        </member>
+        <member name="P:CylinderHelperLib.CylinderProperties.valve_Retract_output_address">
+            <summary>
+            Digital output address string for UI display - retract valve.
+            </summary>
+        </member>
+        <member name="P:CylinderHelperLib.CylinderProperties.safe_to_extend">
+            <summary>
+            Determines if the cylinder is allowed to extend.
+            </summary>
+        </member>
+        <member name="P:CylinderHelperLib.CylinderProperties.safe_to_retract">
+            <summary>
+            Determines if the cylinder is allowed to retract.
+            </summary>
+        </member>
+        <member name="P:CylinderHelperLib.CylinderProperties.timeout_sec">
+            <summary>
+            Timeout duration (in seconds) for cylinder movement.
+            </summary>
+        </member>
+        <member name="P:CylinderHelperLib.CylinderProperties.stableCount_time">
+            <summary>
+            Time (in seconds) a sensor state must be stable to be considered valid.
+            </summary>
+        </member>
+        <member name="P:CylinderHelperLib.CylinderProperties.valve_action_time">
+            <summary>
+            Maximum valve open time to consider valve action (in milliseconds).
+            </summary>
+        </member>
+        <member name="P:CylinderHelperLib.CylinderProperties.Interlocks">
+            <summary>
+            Interlocking Cylinders List
+            </summary>
+        </member>
+        <member name="T:CylinderHelperLib.CylinderErrorCodes">
+            <summary>
+            Represents the error codes for a single cylinder.
+            </summary>
+        </member>
+        <member name="T:CylinderHelperLib.Cylinder">
+            <summary>
+            Represents a pneumatic cylinder with digital I/O control and sensor feedback.
+            </summary>
+        </member>
+        <member name="T:CylinderHelperLib.Cylinder.WriteOpsDelegate">
+            <summary>
+            Delegate for writing digital outputs.
+            </summary>
+            <param name="value">Value to write.</param>
+            <param name="OpNum">Output number.</param>
+            <returns>True if successful, otherwise false.</returns>
+        </member>
+        <member name="T:CylinderHelperLib.Cylinder.ReadDIDelegate">
+            <summary>
+            Delegate for reading digital inputs.
+            </summary>
+            <returns>Array of input states.</returns>
+        </member>
+        <member name="M:CylinderHelperLib.Cylinder.#ctor(CylinderHelperLib.CylinderProperties,CylinderHelperLib.CylinderErrorCodes)">
+            <summary>
+            Initializes a new instance of the <see cref="T:CylinderHelperLib.Cylinder"/> class.
+            </summary>
+            <param name="props">Cylinder configuration properties.</param>
+        </member>
+        <member name="M:CylinderHelperLib.Cylinder.RegisterWriteOpsCallback(CylinderHelperLib.Cylinder.WriteOpsDelegate)">
+            <summary>
+            Registers the write output callback.
+            </summary>
+            <param name="callback">Write output delegate.</param>
+        </member>
+        <member name="M:CylinderHelperLib.Cylinder.RegisterReadDICallback(CylinderHelperLib.Cylinder.ReadDIDelegate)">
+            <summary>
+            Registers the read input callback.
+            </summary>
+            <param name="callback">Read input delegate.</param>
+        </member>
+        <member name="P:CylinderHelperLib.Cylinder.safe_to_extend">
+            <summary>
+            Gets or sets whether it is safe to extend the cylinder.
+            </summary>
+        </member>
+        <member name="P:CylinderHelperLib.Cylinder.safe_to_retract">
+            <summary>
+            Gets or sets whether it is safe to retract the cylinder.
+            </summary>
+        </member>
+        <member name="M:CylinderHelperLib.Cylinder.Cylinder_Extend(System.Int32)">
+            <summary>
+            Extends the cylinder.
+            </summary>
+            <returns>True if the cylinder extended successfully, otherwise false.</returns>
+        </member>
+        <member name="M:CylinderHelperLib.Cylinder.Cylinder_Extend_without_sense(System.Int32)">
+            <summary>
+            Extends the cylinder without sensing Reed
+            </summary>
+            <returns>True if the cylinder extended successfully, otherwise false.</returns>
+        </member>
+        <member name="M:CylinderHelperLib.Cylinder.Cylinder_Retract">
+            <summary>
+            Retracts the cylinder.
+            </summary>
+            <returns>True if the cylinder retracted successfully, otherwise false.</returns>
+        </member>
+        <member name="M:CylinderHelperLib.Cylinder.Cylinder_Retract_without_sense">
+            <summary>
+            Retracts the cylinder.
+            </summary>
+            <returns>True if the cylinder retracted successfully, otherwise false.</returns>
+        </member>
+        <member name="M:CylinderHelperLib.Cylinder.Cylinder_Stop">
+            <summary>
+            Stops the cylinder by closing both valves (only valid for 5/3 valve).
+            </summary>
+            <returns>True if successful, otherwise false.</returns>
+        </member>
+        <member name="P:CylinderHelperLib.Cylinder.IsExtended">
+            <summary>
+            Gets whether the cylinder is currently extended.
+            </summary>
+        </member>
+        <member name="P:CylinderHelperLib.Cylinder.IsRetracted">
+            <summary>
+            Gets whether the cylinder is currently retracted.
+            </summary>
+        </member>
+        <member name="P:CylinderHelperLib.Cylinder.IsBothSensed">
+            <summary>
+            Gets whether the cylinder is currently retracted.
+            </summary>
+        </member>
+        <member name="M:CylinderHelperLib.Cylinder.Cylinder_Extend_Manual_Mode">
+            <summary>
+            Asynchronously extends the cylinder (UI-friendly).
+            </summary>
+            <returns>Task returning true if successful, otherwise false.</returns>
+        </member>
+        <member name="M:CylinderHelperLib.Cylinder.Cylinder_Retract_Manual_Mode">
+            <summary>
+            Asynchronously retracts the cylinder (UI-friendly).
+            </summary>
+            <returns>Task returning true if successful, otherwise false.</returns>
+        </member>
+        <member name="M:CylinderHelperLib.Cylinder.Cylinder_Extend_without_sense_Manual_Mode">
+            <summary>
+            Asynchronously extends the cylinder (UI-friendly).
+            </summary>
+            <returns>Task returning true if successful, otherwise false.</returns>
+        </member>
+        <member name="M:CylinderHelperLib.Cylinder.Cylinder_Retract_without_sense_Manual_Mode">
+            <summary>
+            Asynchronously retracts the cylinder (UI-friendly).
+            </summary>
+            <returns>Task returning true if successful, otherwise false.</returns>
+        </member>
+    </members>
+</doc>

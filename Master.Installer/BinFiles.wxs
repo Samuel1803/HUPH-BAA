@@ -1,0 +1,238 @@
+﻿<Wix xmlns="http://wixtoolset.org/schemas/v4/wxs">
+    <Fragment>
+        <DirectoryRef Id="INSTALLFOLDER">
+            <Directory Id="dirManT3_JS0BFvUCyw_mBNJ6DaIpg" Name="Data" />
+            <Directory Id="dirVypzH5mCK5rfBqSvXi1LnUQkdsE" Name="ICO" />
+        </DirectoryRef>
+    </Fragment>
+    <Fragment>
+        <ComponentGroup Id="BinFiles">
+            <Component Id="cmpNS5WX0bGYgnSTYRIwhfkRF0hCWU" Directory="INSTALLFOLDER" Guid="{D8D0DEE1-9DD9-4B66-B19E-AF703B0CA763}">
+                <File Id="filmP8u3ZUAjxNz4OI6L0eSm.mCOBc" KeyPath="yes" Source="$(var.SourceDir)\AdvMotAPI.dll" />
+            </Component>
+            <Component Id="cmpcjXA_amd7IzkXIBDddCOb83A0os" Directory="INSTALLFOLDER" Guid="{36C4A5F0-489E-4B43-A45A-000B7E8B3F7B}">
+                <File Id="filecmaI1Zv1epsY8G3oj4jse3zweM" KeyPath="yes" Source="$(var.SourceDir)\Card.dll" />
+            </Component>
+            <Component Id="cmpE2yX_JJQjwVYWw8njFUr_O7eacQ" Directory="INSTALLFOLDER" Guid="{DEC28301-E25B-4EA0-B006-10DE60C612BC}">
+                <File Id="filPnri6acZaFEJN0_3rNAO3CB7uh0" KeyPath="yes" Source="$(var.SourceDir)\CardDLL.dll" />
+            </Component>
+            <Component Id="cmp.YTP8V5GsADF9zHarYyoAp_lnM4" Directory="INSTALLFOLDER" Guid="{82A48F59-6C41-400B-9A56-D5F70A3A93EE}">
+                <File Id="filR18XSsD8OCFiflrxOekMaHzn9Cw" KeyPath="yes" Source="$(var.SourceDir)\CylinderHelperLib.dll" />
+            </Component>
+            <Component Id="cmpmyBSzgBosHq7KfvsxDGFHDyrc78" Directory="INSTALLFOLDER" Guid="{C09BA888-CFDB-44C1-AA7D-1DA824346585}">
+                <File Id="filSa4vdp972C.5Ah2uOwe8apcVsRM" KeyPath="yes" Source="$(var.SourceDir)\ExceptionLib.dll" />
+            </Component>
+            <Component Id="cmpx6ywreiO5vLdv.nYhBzHHS3M_.E" Directory="INSTALLFOLDER" Guid="{CF4DD299-E937-4143-A0D4-9A233E64A549}">
+                <File Id="filWpUmjWmJrUrtAycliinniHjsxc4" KeyPath="yes" Source="$(var.SourceDir)\HCCard.dll" />
+            </Component>
+            <Component Id="cmpNtUvj_HYhQzJnBJt2FzKqPrf6bA" Directory="INSTALLFOLDER" Guid="{D00AC29E-A609-4187-9CFE-FFFEA0BE6E99}">
+                <File Id="filVUsLKY8bWVyh5frADc431WBR7SQ" KeyPath="yes" Source="$(var.SourceDir)\HelperClassLib.dll" />
+            </Component>
+            <Component Id="cmpw8Clm4sJI_bTFk8VNVrLOWaz098" Directory="INSTALLFOLDER" Guid="{385DAA2C-A53E-4C4E-B742-7DF75BC195E6}">
+                <File Id="filwciI8ZhkvM4ib4e.L49GwiRYUA4" KeyPath="yes" Source="$(var.SourceDir)\IO_Stepper.dll" />
+            </Component>
+            <Component Id="cmpVxlmWEZjkeR7U5R4NhizVZoxSVw" Directory="INSTALLFOLDER" Guid="{4F2309EF-4EDD-42CC-A709-B41700011305}">
+                <File Id="filRru6RP3QT7Tln_Tu9uth6IDTwA0" KeyPath="yes" Source="$(var.SourceDir)\Master.Configuration.dll" />
+            </Component>
+            <Component Id="cmpv7zAN75EHTq1nh6QlgtiUEP_88o" Directory="INSTALLFOLDER" Guid="{B59AD190-4EFA-4B40-B26B-3002174A5D7E}">
+                <File Id="filviJTzwRC8nqYTiLABMQvXREZpIU" KeyPath="yes" Source="$(var.SourceDir)\Master.Configuration.pdb" />
+            </Component>
+            <Component Id="cmpMIo2nhteAz7a_XTftFY4j7winzA" Directory="INSTALLFOLDER" Guid="{0184CE1D-92B2-43BA-BE5E-B431A61894CC}">
+                <File Id="filnCy7SsWAOKBdeqE_U6uUlIiv_vM" KeyPath="yes" Source="$(var.SourceDir)\Master.Monitor.dll" />
+            </Component>
+            <Component Id="cmpbh8y4wqDwNoI7Dv35hj6mF7ip5o" Directory="INSTALLFOLDER" Guid="{4CA99291-66A2-4EB6-8414-8F8F33795330}">
+                <File Id="filszmorEmP5KtbNist4zdNXVXDfME" KeyPath="yes" Source="$(var.SourceDir)\Master.Monitor.pdb" />
+            </Component>
+            <Component Id="cmpjMQGgk6FBpRO8LVsppH958YqWGY" Directory="INSTALLFOLDER" Guid="{B3C41022-4C3F-41E3-BC2D-71ADEBBF1106}">
+                <File Id="filL.DegoSqxIW2Bm0co_oC7CQ7UP0" KeyPath="yes" Source="$(var.SourceDir)\Master.SequenceHandler.dll" />
+            </Component>
+            <Component Id="cmpIvVWj9pi42dYc7KCrKNcPB7FBwM" Directory="INSTALLFOLDER" Guid="{B8F105C8-7A0E-4333-956D-D82FC8212EDE}">
+                <File Id="filf6t_sfbh3AcIo.a64jR8kWKVybo" KeyPath="yes" Source="$(var.SourceDir)\Master.SequenceHandler.pdb" />
+            </Component>
+            <Component Id="cmp5WLqivIQFZ9MNIU3Sqiqur0GsOo" Directory="INSTALLFOLDER" Guid="{62D3C4F5-029F-4836-8D1A-DAF982AD540A}">
+                <File Id="filJavLFqpMFcTvImCrFy0IMjbIC5w" KeyPath="yes" Source="$(var.SourceDir)\Master.Sequences.dll" />
+            </Component>
+            <Component Id="cmpr.zS5IVetXEZNjKwO5FCaV.6Flw" Directory="INSTALLFOLDER" Guid="{B9EDF2CB-8D01-476A-883F-A691F45E8EB6}">
+                <File Id="filroEixwZhPfCZKiyNczvRD6.zz_8" KeyPath="yes" Source="$(var.SourceDir)\Master.Sequences.pdb" />
+            </Component>
+            <Component Id="cmpGtsGlnMCD.NIxFP5jtEZ4XKok5M" Directory="INSTALLFOLDER" Guid="{69BE8E23-F9BF-4E8B-8BDF-5336AE2FEA60}">
+                <File Id="filfMs_k5pK60GX7GDY_527JSrPDKo" KeyPath="yes" Source="$(var.SourceDir)\Master.SharedUtilities.dll" />
+            </Component>
+            <Component Id="cmpSnYahk9EC9A8e3ZD5rsZgjpJ.hE" Directory="INSTALLFOLDER" Guid="{6D2932C6-008B-4A5A-BA5D-6E606F732D53}">
+                <File Id="fil7AkqBkrr0h_zsDoV6P3DUEx2iio" KeyPath="yes" Source="$(var.SourceDir)\Master.SharedUtilities.pdb" />
+            </Component>
+            <Component Id="cmp39Q.GuKpO35FqLmIyJ3xnIPVeDA" Directory="INSTALLFOLDER" Guid="{84424C6E-93EE-4665-A18A-6FD51FE5D49E}">
+                <File Id="fil0mC8HjTr6dgRIALrL4_ULHMuJJ4" KeyPath="yes" Source="$(var.SourceDir)\Master.UI.exe" />
+            </Component>
+            <Component Id="cmpRNPVpCRh2yKFi_2LeYoN3fYslac" Directory="INSTALLFOLDER" Guid="{37C8BEF2-0E58-4E6E-853C-87DE7DAA7E48}">
+                <File Id="filI_SHzVk5BZkzr22..HmCTLQShC0" KeyPath="yes" Source="$(var.SourceDir)\Master.UI.exe.config" />
+            </Component>
+            <Component Id="cmpAya04vJSPgLWvWVmQfInaiW.Nb8" Directory="INSTALLFOLDER" Guid="{6905B274-EF9D-45DB-9440-048C37DD59BC}">
+                <File Id="filvM0eXxIgOPzrrSK47pOUdRcyeho" KeyPath="yes" Source="$(var.SourceDir)\Master.UI.Library.dll" />
+            </Component>
+            <Component Id="cmp9fKGkVSpUqU9RCuG3AMEVsa3wYY" Directory="INSTALLFOLDER" Guid="{916891D0-5A9B-4DBE-BE46-BA0EDAB06858}">
+                <File Id="fil2hAti0DEPl72mW0kAX3lOxnY0Ww" KeyPath="yes" Source="$(var.SourceDir)\Master.UI.Library.pdb" />
+            </Component>
+            <Component Id="cmpG_8kadtdLOkhxUuxP478ukFRk70" Directory="INSTALLFOLDER" Guid="{09726729-2B0E-4A8E-9F76-D92BE535052D}">
+                <File Id="filvWmUkcIyUzkdXTDr.5B6VXNIRts" KeyPath="yes" Source="$(var.SourceDir)\Master.UI.pdb" />
+            </Component>
+            <Component Id="cmpyjDAB.WKcTwgVDE4D_sbUZAeN4U" Directory="INSTALLFOLDER" Guid="{A33BC352-6C1A-41B6-9D7C-303D8A0D8FCF}">
+                <File Id="filQoyHtvEBAT9fl0PuEAK0iAJV518" KeyPath="yes" Source="$(var.SourceDir)\Newtonsoft.Json.dll" />
+            </Component>
+            <Component Id="cmpBxOmwHPiERs9AXL5CHpaOnhRJc8" Directory="INSTALLFOLDER" Guid="{6FB1BC99-E69E-4787-AFC3-6402844D6D87}">
+                <File Id="filWBBBe469U76h4K2D6jMxOITKARA" KeyPath="yes" Source="$(var.SourceDir)\ServoFunctions.dll" />
+            </Component>
+            <Component Id="cmpiI7V_2zLZ17Zs2kB_H1Ei1EXD8I" Directory="INSTALLFOLDER" Guid="{4DA0FEE4-39F1-49CA-A198-D17F10F9B1AD}">
+                <File Id="filnw8gBMucjw3mJf554VEBiV1g6XE" KeyPath="yes" Source="$(var.SourceDir)\System.Buffers.dll" />
+            </Component>
+            <Component Id="cmpkSII2U2cFY1bGvGWf2vHDrhuQTY" Directory="INSTALLFOLDER" Guid="{E198A0F4-A727-4DD1-853D-98F8FC08F518}">
+                <File Id="filqM0d41OrOU0FmGu0b1lg35sdhAM" KeyPath="yes" Source="$(var.SourceDir)\System.Buffers.xml" />
+            </Component>
+            <Component Id="cmpGxKzGwzuerVtr5B4bM5Oj0wNiqc" Directory="INSTALLFOLDER" Guid="{9DE31E33-B1F4-4BF4-9B6E-F138A88D7094}">
+                <File Id="filvtHxs8TuQtZexwpwEP5mwTc.Nts" KeyPath="yes" Source="$(var.SourceDir)\System.Memory.dll" />
+            </Component>
+            <Component Id="cmpBVKZs3lA9BCGOsnuMI8WXl4RH4c" Directory="INSTALLFOLDER" Guid="{F451809C-A1B8-4334-85DB-FE6A92C302E9}">
+                <File Id="filIcCIRpDQIKzc_YiCMEK31DLdNcg" KeyPath="yes" Source="$(var.SourceDir)\System.Memory.xml" />
+            </Component>
+            <Component Id="cmpeif4wLah0FFlcoAMROoE79wILuI" Directory="INSTALLFOLDER" Guid="{5DEA4C8E-F9F7-4077-998E-38F903FFAF9E}">
+                <File Id="filXQUsZi.UGLUt_6QA9nUOmNT7mJg" KeyPath="yes" Source="$(var.SourceDir)\System.Numerics.Vectors.dll" />
+            </Component>
+            <Component Id="cmpy4I5d_6L0wpLBrGcETTBC7lOa_0" Directory="INSTALLFOLDER" Guid="{00935287-2CDB-4A38-AE75-DA48CE878629}">
+                <File Id="filmHRsMyJjBr1Bt906oCVKTsyrDZo" KeyPath="yes" Source="$(var.SourceDir)\System.Numerics.Vectors.xml" />
+            </Component>
+            <Component Id="cmpMdKG5HJeoljMmbHEaH.OS2OtM_g" Directory="INSTALLFOLDER" Guid="{D3EEB3BE-CCF3-4E49-8B2C-1720F62B5E24}">
+                <File Id="filP.NVNnsSBA0nld8j6ga33t9zL8o" KeyPath="yes" Source="$(var.SourceDir)\System.Runtime.CompilerServices.Unsafe.dll" />
+            </Component>
+            <Component Id="cmpHyzfEMow8xDtSere2bqwa1dxyqg" Directory="INSTALLFOLDER" Guid="{9F62967D-93D0-45EA-B622-E5ACA6EFF422}">
+                <File Id="filbff.WuwwpNBs7HyY3BCvPcQOaGo" KeyPath="yes" Source="$(var.SourceDir)\System.Runtime.CompilerServices.Unsafe.xml" />
+            </Component>
+            <Component Id="cmpukTrQNOEWqphn8kdcwB0v9ueqNE" Directory="INSTALLFOLDER" Guid="{5205EB70-EC98-4914-89FB-6078C4B3A9D4}">
+                <File Id="filHSjSG4wmOLIDq1EWlfXedTXETL4" KeyPath="yes" Source="$(var.SourceDir)\System.Text.Encoding.CodePages.dll" />
+            </Component>
+            <Component Id="cmpKD3qRi7.SG780b.X1g1Mr0fi6Co" Directory="INSTALLFOLDER" Guid="{A36838B5-2979-4EB8-992C-09B01B3B2EE5}">
+                <File Id="fil3m4WUaLFPolKpk1.748fQXmkKQo" KeyPath="yes" Source="$(var.SourceDir)\System.Text.Encoding.CodePages.xml" />
+            </Component>
+            <Component Id="cmp.TSnITtdmUpAPiIqfHbI.RhXK3o" Directory="INSTALLFOLDER" Guid="{5014741E-8E3C-4C5B-8C5F-3C795D0D5C04}">
+                <File Id="filvRxQoug7SsERuGOnqJxs4ASddhI" KeyPath="yes" Source="$(var.SourceDir)\Transform_Language_Tool.dll" />
+            </Component>
+            <Component Id="cmp2WwslnuN9NSLU6Kkday3vtg639k" Directory="INSTALLFOLDER" Guid="{377C9515-5E56-46EB-8B60-73435610CDEA}">
+                <File Id="filcUTcMtZC0zjqwn8Ai1gSTBDyO2k" KeyPath="yes" Source="$(var.SourceDir)\VaccumHelperLib.dll" />
+            </Component>
+            <Component Id="cmppQCgLK6_RqB0riM1hDK9cq3.8IM" Directory="dirManT3_JS0BFvUCyw_mBNJ6DaIpg" Guid="{584F1837-9D2A-432F-93AB-BD75822E77DE}">
+                <File Id="filhDDmchP6J4ZAMQuVIuQ52v_aKYk" KeyPath="yes" Source="$(var.SourceDir)\Data\AlarmInfo - Copy.csv" />
+            </Component>
+            <Component Id="cmpfug29SVb26gNCedytY57ZH81oZI" Directory="dirManT3_JS0BFvUCyw_mBNJ6DaIpg" Guid="{C156ABA2-B260-4B2E-8D09-880687BAA369}">
+                <File Id="filCqr9gDQGz2zmXZNVZtMr2nQi5UA" KeyPath="yes" Source="$(var.SourceDir)\Data\AlarmInfo.csv" />
+            </Component>
+            <Component Id="cmpHa5v1uzpxz8pS8C7fR_714POSD0" Directory="dirManT3_JS0BFvUCyw_mBNJ6DaIpg" Guid="{672B54B9-6444-4A37-A3A0-69542009EC93}">
+                <File Id="filQV0mhFnC3oki0Ofr_ljexjd5Wy4" KeyPath="yes" Source="$(var.SourceDir)\Data\AvailableDevices.csv" />
+            </Component>
+            <Component Id="cmp.9ScQbyCVxZ3oeAZs3NkyZputQY" Directory="dirManT3_JS0BFvUCyw_mBNJ6DaIpg" Guid="{F1B3A0A8-3014-4269-8D3D-A78005410D6A}">
+                <File Id="filI7BLfaMlyot0T5Trl8cR8BVzmyk" KeyPath="yes" Source="$(var.SourceDir)\Data\AxisList.csv" />
+            </Component>
+            <Component Id="cmp_kdcwmxTNLADBdLPkniU3ZTU55k" Directory="dirManT3_JS0BFvUCyw_mBNJ6DaIpg" Guid="{5E8B2169-222D-4710-AFB6-FF08A392A23C}">
+                <File Id="filu0VtpiizIopEXmrsafQwYr7n5bI" KeyPath="yes" Source="$(var.SourceDir)\Data\BTHGantryReceipe_Param.csv" />
+            </Component>
+            <Component Id="cmpuOb.ruoD0bZMewIaiVcDVh6CrII" Directory="dirManT3_JS0BFvUCyw_mBNJ6DaIpg" Guid="{2B98065C-4317-4EA9-A6B0-49E21108B2A3}">
+                <File Id="filMfG2wqVgCemtj_lAPc2Xmu1ZLow" KeyPath="yes" Source="$(var.SourceDir)\Data\Config.csv" />
+            </Component>
+            <Component Id="cmp5AekMyoEV6_xm6F5x4xqlp.h1aA" Directory="dirManT3_JS0BFvUCyw_mBNJ6DaIpg" Guid="{44A717F0-E4B1-476A-8AE1-C25118CCCE8E}">
+                <File Id="filo5fzYEJ.gGfoGtoxSM1Nm61uM0A" KeyPath="yes" Source="$(var.SourceDir)\Data\config.txt" />
+            </Component>
+            <Component Id="cmpyxWiu1PMSIUnf_1E.UVKfJt8bDk" Directory="dirManT3_JS0BFvUCyw_mBNJ6DaIpg" Guid="{E5891905-964F-4DC9-BC69-36C5C109597E}">
+                <File Id="filHBHUWqOiBg1DXlv7RJKv2b_UTQM" KeyPath="yes" Source="$(var.SourceDir)\Data\ConveyorStepper.xml" />
+            </Component>
+            <Component Id="cmprUVqLpq4Jf2Z8qWPmP6_fUsd26U" Directory="dirManT3_JS0BFvUCyw_mBNJ6DaIpg" Guid="{064ECF1C-7CB5-4A57-8DC6-C2ABDB7E406B}">
+                <File Id="filMKcJLsDORqwR_PXqIlJ8Pthug1o" KeyPath="yes" Source="$(var.SourceDir)\Data\cylinders - Copy.xml" />
+            </Component>
+            <Component Id="cmpFu2T7YZEeHrFtXtJcgbmEiGlVa4" Directory="dirManT3_JS0BFvUCyw_mBNJ6DaIpg" Guid="{328417A7-0450-423E-AFD4-D31A1AAB0C31}">
+                <File Id="filn25jNN8UtUNygkZ1wWg3OHSRqcc" KeyPath="yes" Source="$(var.SourceDir)\Data\cylinders.xml" />
+            </Component>
+            <Component Id="cmpwKFpCt0d7Dgb9J5d4mTjN5FHol0" Directory="dirManT3_JS0BFvUCyw_mBNJ6DaIpg" Guid="{F7D8B05C-D093-403D-8D1A-A19F31E194E6}">
+                <File Id="filNeRGwWgLf._g2dt74CQKjzB0QXM" KeyPath="yes" Source="$(var.SourceDir)\Data\cylindersSample.xml" />
+            </Component>
+            <Component Id="cmpHSR5uqVN4K_elwtRHGaeqxYoxUg" Directory="dirManT3_JS0BFvUCyw_mBNJ6DaIpg" Guid="{C33C3B96-2EAC-4DFE-90AD-E999DDB06DEA}">
+                <File Id="filIkHvGkk4yPEjAmHmtDDbXLnq._4" KeyPath="yes" Source="$(var.SourceDir)\Data\GantryStructure.xml" />
+            </Component>
+            <Component Id="cmpatsarKjhgTZOGCXz774LcCdJfaw" Directory="dirManT3_JS0BFvUCyw_mBNJ6DaIpg" Guid="{60685AA9-827F-414D-9D1A-978F3A14CC2E}">
+                <File Id="filTBkNNF8zRzLcNbgZIBPKa0M53eo" KeyPath="yes" Source="$(var.SourceDir)\Data\InspectionModuleReceipe_Param.csv" />
+            </Component>
+            <Component Id="cmpJs5suf1MfK3KcOGy5JSFQrNUn94" Directory="dirManT3_JS0BFvUCyw_mBNJ6DaIpg" Guid="{8779671B-732B-40AE-BA7C-3A3BE634D31E}">
+                <File Id="filbdlC_zyGoDg3T8FPWgjFMutLNGE" KeyPath="yes" Source="$(var.SourceDir)\Data\IOChecks.csv" />
+            </Component>
+            <Component Id="cmphz2ZLXtA51vw213ig4IcX7674g0" Directory="dirManT3_JS0BFvUCyw_mBNJ6DaIpg" Guid="{47572019-A2D4-46AA-A053-2E6657E07416}">
+                <File Id="filKVA_4Lgkly2FgghrkQz4FyDBBWM" KeyPath="yes" Source="$(var.SourceDir)\Data\IPandPort_NumberList.xml" />
+            </Component>
+            <Component Id="cmpyk1E5gia0bwdsX5eEwy1.F1L_2g" Directory="dirManT3_JS0BFvUCyw_mBNJ6DaIpg" Guid="{8DDD915C-F3D0-4F15-92B7-7BA855D057CA}">
+                <File Id="filjdKKsm_3dL6wlbjQnBQJI7J43Sk" KeyPath="yes" Source="$(var.SourceDir)\Data\LightControl_Param.csv" />
+            </Component>
+            <Component Id="cmpyHIDRIwhBClqSK3wvmVm_OK5B24" Directory="dirManT3_JS0BFvUCyw_mBNJ6DaIpg" Guid="{700D65BB-0E6C-4A11-AB24-1932578E3EA1}">
+                <File Id="file5f3WPtaz0XRzSnzxnN4UotKS0c" KeyPath="yes" Source="$(var.SourceDir)\Data\Motor_Param.csv" />
+            </Component>
+            <Component Id="cmpVCkChwwd3FcEXEIc2yX_HV8wOgE" Directory="dirManT3_JS0BFvUCyw_mBNJ6DaIpg" Guid="{F75D20DE-A800-4862-89C8-BE9C5C19BA2B}">
+                <File Id="filUAQIOmDGejqTaPi5ujaBcewjD38" KeyPath="yes" Source="$(var.SourceDir)\Data\PressingModuleReceipe_Param.csv" />
+            </Component>
+            <Component Id="cmpN0MPIaZQFLk4x4xWtgj6MF9Sbxk" Directory="dirManT3_JS0BFvUCyw_mBNJ6DaIpg" Guid="{7DA4C110-EC2A-44E4-8032-D17FA944707D}">
+                <File Id="filY_08c9.UqojDsgLLEBcEAW_D8q8" KeyPath="yes" Source="$(var.SourceDir)\Data\RoboReceipe_Param.csv" />
+            </Component>
+            <Component Id="cmpMJeEEb_kxyJI2X2TLtUfXOyKU.Y" Directory="dirManT3_JS0BFvUCyw_mBNJ6DaIpg" Guid="{C3D2DCE2-7A7F-4FD5-9C90-23A1611CC25E}">
+                <File Id="filfHj2288bgyrs2VawAitoB7JBgsU" KeyPath="yes" Source="$(var.SourceDir)\Data\Servos.xml" />
+            </Component>
+            <Component Id="cmp3NBb3xdf6c5cceg3MuUFhaVAKM0" Directory="dirManT3_JS0BFvUCyw_mBNJ6DaIpg" Guid="{50EAA949-C227-45BC-84EA-EEEC9820E5E1}">
+                <File Id="filr7iPOMLq26pRN_Z2xtLE2aJD7YA" KeyPath="yes" Source="$(var.SourceDir)\Data\Steppers.xml" />
+            </Component>
+            <Component Id="cmpx7gu_JVvMLYz4YrENT6ISVEtQMk" Directory="dirManT3_JS0BFvUCyw_mBNJ6DaIpg" Guid="{815923E4-4FE2-4A0C-AC00-AA3889C99798}">
+                <File Id="filixN4TYbxV0eZ1OOrMctKPN5.8Ko" KeyPath="yes" Source="$(var.SourceDir)\Data\Vacuums.xml" />
+            </Component>
+            <Component Id="cmpoIp1Dh1c8SZT_c6rXel7LY0om.w" Directory="diro8.MBpaIn45s366ObRpixWPstnQ" Guid="{C4E49837-93A0-45C7-B7DA-8B0679B95099}">
+                <File Id="fil3Ns89Y6.TlShyL0HDbNE2BTkUCA" KeyPath="yes" Source="$(var.SourceDir)\Data\Settings\AE_LIMITS_CPK.xml" />
+            </Component>
+            <Component Id="cmp7n6RVwfFscsMwi4s2m.ApWFJZ.c" Directory="diro8.MBpaIn45s366ObRpixWPstnQ" Guid="{00A5E429-EE49-4066-BCBE-F3D689771A0E}">
+                <File Id="fil9lVcCbXbv5fDvkuB8tYeuZjnYk4" KeyPath="yes" Source="$(var.SourceDir)\Data\Settings\AE_LIMITS_GRR.xml" />
+            </Component>
+            <Component Id="cmpzoQQyY01hHzt32ztb_dHW8ClcS8" Directory="diro8.MBpaIn45s366ObRpixWPstnQ" Guid="{977977AA-8102-41A7-9977-407B63E52A6F}">
+                <File Id="fil7U.BpmwfvetLO7JGiDLO45W95Bk" KeyPath="yes" Source="$(var.SourceDir)\Data\Settings\AE_LIMITS_PRODUCTION.xml" />
+            </Component>
+            <Component Id="cmp5aX9J0qYusfcVYCeldlbOgIH_4w" Directory="diro8.MBpaIn45s366ObRpixWPstnQ" Guid="{48FBDE1E-EE1F-43FF-9F2C-8B84DC0BE082}">
+                <File Id="fildS3rCFpv9hG6noolOONycRmztkA" KeyPath="yes" Source="$(var.SourceDir)\Data\Settings\Axis_Parameters.xml" />
+            </Component>
+            <Component Id="cmpMKGhJA3iEN.QkRPk8_2Sp4DKzlA" Directory="diro8.MBpaIn45s366ObRpixWPstnQ" Guid="{5E05E8FB-0F86-4B9E-A133-940C17DED889}">
+                <File Id="fil.SgBNLWCcrDCZB1DrkJ7AN0SV64" KeyPath="yes" Source="$(var.SourceDir)\Data\Settings\SerialComm_Settings.xml" />
+            </Component>
+            <Component Id="cmpqTpa4WcH1k9dmW6AVspPfiVef30" Directory="diro8.MBpaIn45s366ObRpixWPstnQ" Guid="{700F2E81-3720-400E-87F7-64B38307BA2C}">
+                <File Id="filerpRZbA_7tyVHxyM5xiBGKHraB4" KeyPath="yes" Source="$(var.SourceDir)\Data\Settings\SFC_PDCA.xml" />
+            </Component>
+            <Component Id="cmpGWVGQ2fUcbZZRx9khjZZ5ibwUQk" Directory="diro8.MBpaIn45s366ObRpixWPstnQ" Guid="{548DF64D-F02F-48E8-8F1A-43751BE21A23}">
+                <File Id="filt6mKzOsUDe7X5I4yVRH9OJXUjbM" KeyPath="yes" Source="$(var.SourceDir)\Data\Settings\TCPIP_Settings.xml" />
+            </Component>
+            <Component Id="cmpm4OZ8ZoQ4HI.qCBwrgk4kfAeFi8" Directory="diro8.MBpaIn45s366ObRpixWPstnQ" Guid="{AE64909A-252B-4A39-BF9B-952CBD306E8C}">
+                <File Id="filnGw.aMuqSk0oCIAEyuvh9BadGe0" KeyPath="yes" Source="$(var.SourceDir)\Data\Settings\Vision_Settings.xml" />
+            </Component>
+            <Component Id="cmp8s6OtxdqlHW.3qZMEUlrkw0zAoE" Directory="dirdRWLVPq8mdnfNZImoRt5EQ3DcdU" Guid="{D11AB7CC-4C48-4DB8-9C97-FF19D0DFCB91}">
+                <File Id="filg_7PalfUiSBfdsrNeLTKbOtWPyQ" KeyPath="yes" Source="$(var.SourceDir)\Data\SFC_PDCA\AE_LIMITS_CPK.csv" />
+            </Component>
+            <Component Id="cmprB1736pwboUFyiwZ1M.fXslsspM" Directory="dirdRWLVPq8mdnfNZImoRt5EQ3DcdU" Guid="{060C2C0E-DFF4-4A43-8CB3-1C48BAC45531}">
+                <File Id="filmyZ6pJltWikpA0ONocFOtuVCRpg" KeyPath="yes" Source="$(var.SourceDir)\Data\SFC_PDCA\AE_LIMITS_GRR.csv" />
+            </Component>
+            <Component Id="cmpEujHeJW38WeZoI9Tg5Vab9r7yz8" Directory="dirdRWLVPq8mdnfNZImoRt5EQ3DcdU" Guid="{17E04040-1C5D-4823-B8DB-3589A3027EDF}">
+                <File Id="filLVDwoEvd3KRAtf1mYbzH1DytlJI" KeyPath="yes" Source="$(var.SourceDir)\Data\SFC_PDCA\AE_LIMITS_PRODUCTION.csv" />
+            </Component>
+            <Component Id="cmplkLbjNuLUs.N8ml_14GOstLmvpg" Directory="dirVypzH5mCK5rfBqSvXi1LnUQkdsE" Guid="{6D093DFB-5FB4-4938-8ADB-0641571DF72C}">
+                <File Id="filku4sLPs3.Gjs_grJxozDBYzoD8U" KeyPath="yes" Source="$(var.SourceDir)\ICO\signal_off.png" />
+            </Component>
+            <Component Id="cmp7wd26eYoL9jUKB0rHQ3CZozJdbA" Directory="dirVypzH5mCK5rfBqSvXi1LnUQkdsE" Guid="{41448170-7E07-42C1-BCF7-E12191506FB4}">
+                <File Id="fil.arL1s55lR21GMSgKJHSJ11xCMQ" KeyPath="yes" Source="$(var.SourceDir)\ICO\signal_on.png" />
+            </Component>
+        </ComponentGroup>
+    </Fragment>
+    <Fragment>
+        <DirectoryRef Id="dirManT3_JS0BFvUCyw_mBNJ6DaIpg">
+            <Directory Id="dirdRWLVPq8mdnfNZImoRt5EQ3DcdU" Name="SFC_PDCA" />
+        </DirectoryRef>
+    </Fragment>
+    <Fragment>
+        <DirectoryRef Id="dirManT3_JS0BFvUCyw_mBNJ6DaIpg">
+            <Directory Id="diro8.MBpaIn45s366ObRpixWPstnQ" Name="Settings" />
+        </DirectoryRef>
+    </Fragment>
+</Wix>

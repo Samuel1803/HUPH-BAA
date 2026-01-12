@@ -1,0 +1,13 @@
+<Configuration>
+	<DirectoryPath>D:\Logger_V1\Logs</DirectoryPath>
+	<Retention>3</Retention>
+	<FileExtension>.csv</FileExtension>
+	<SQLTableName></SQLTableName>
+	<Database></Database>
+	<MachineName>XAA-V64</MachineName>
+	<InputPort>26</InputPort>
+	<OutputPort>24</OutputPort>
+	<SqlConnectionString>Server=DESKTOP-MBSTGH7\SQLEXPRESS;Database=Teal_Master;Trusted_Connection=True;</SqlConnectionString>
+	<Program>V54</Program>
+	<Version>V1.0</Version>
+</Configuration>

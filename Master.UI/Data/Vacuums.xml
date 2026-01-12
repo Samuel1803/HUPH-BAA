@@ -1,0 +1,27 @@
+<Vacuums>
+	<Vacuum VacuumConfig="XTH_Pick_Vacc" VacuumName="XTH_Pick_Vacc"
+			VacuumFeedbackEnumName="Vcm_Gen_XTH_Pick_Suc_Fb" VacuumFeedbackInputAddress="X11-04" 
+			VacuumOnOffEnumName="Vcm_Gen_XTH_Pick_Vacc_Suc_On" VacuumOnOffOutputAddress="Y3-01" 
+			BlowOnOffEnumName="Vcm_Gen_XTH_Pick_Vacc_Blow_On" BlowOnOffOutputAddress="Y3-00" TimeoutSec="3" StableCountTime="5" 
+			VacuumButton="Vacuum" BlowButton="Blow" OffButton="Off" EnableVacuumButton="TRUE" EnableBlowButton="TRUE" EnableOffButton="TRUE" EnableAllButtons="TRUE" />
+	
+	<Vacuum VacuumConfig="XTH_Lock_Vacc" VacuumName="XTH_Lock_Vacc" 
+			VacuumFeedbackEnumName="Vcm_Gen_XTH_Lock_Suc_Fb" VacuumFeedbackInputAddress="X11-05" 
+			VacuumOnOffEnumName="Vcm_Gen_XTH_Lock_Vacc_Suc_On" VacuumOnOffOutputAddress="Y3-03" 
+			BlowOnOffEnumName="Vcm_Gen_XTH_Lock_Vacc_Blow_On" BlowOnOffOutputAddress="Y3-02" TimeoutSec="3" StableCountTime="5" 
+			VacuumButton="Vacuum" BlowButton="Blow" OffButton="Off" EnableVacuumButton="TRUE" EnableBlowButton="TRUE" EnableOffButton="TRUE" EnableAllButtons="TRUE" />
+	
+	<Vacuum VacuumConfig="Rbt_XTH_Pick_Vacc" VacuumName="Rbt_XTH_Pick_Vacc" 
+			VacuumFeedbackEnumName="Vcm_Gen_Rbt_XTH_Pick_Suc_Fb" VacuumFeedbackInputAddress="X11-06" 
+			VacuumOnOffEnumName="Vcm_Gen_Rbt_XTH_Pick_Vacc_Suc_On" VacuumOnOffOutputAddress="Y3-05" 
+			BlowOnOffEnumName="Vcm_Gen_Rbt_XTH_Pick_Vacc_Blow_On" BlowOnOffOutputAddress="Y3-04" TimeoutSec="3" StableCountTime="5" 
+			VacuumButton="Vacuum" BlowButton="Blow" OffButton="Off" EnableVacuumButton="TRUE" EnableBlowButton="TRUE" EnableOffButton="TRUE" EnableAllButtons="TRUE" />
+</Vacuums>
+
+	
+	
+	
+	
+	
+	
+

@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{01E4A716-A887-460E-BE2A-F5C1991CBF09}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>Master.UI.Library</RootNamespace>
+    <AssemblyName>Master.UI.Library</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="CardDLL">
+      <HintPath>..\References\CardDLL.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Xml" />
+    <Reference Include="Transform_Language_Tool">
+      <HintPath>..\References\Transform_Language_Tool.dll</HintPath>
+    </Reference>
+    <Reference Include="VaccumHelperLib">
+      <HintPath>..\References\VaccumHelperLib.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Controls\RbtInputState.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Controls\RbtInputState.designer.cs">
+      <DependentUpon>RbtInputState.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Controls\RbtOutputState.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Controls\RbtOutputState.designer.cs">
+      <DependentUpon>RbtOutputState.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Controls\UCCylinder.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Controls\UCCylinder.Designer.cs">
+      <DependentUpon>UCCylinder.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Controls\UCVaccum.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Controls\UCVaccum.Designer.cs">
+      <DependentUpon>UCVaccum.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\AlarmPopup.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\AlarmPopup.Designer.cs">
+      <DependentUpon>AlarmPopup.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\DynamicCylinder.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\DynamicCylinder.Designer.cs">
+      <DependentUpon>DynamicCylinder.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\DynamicVaccum.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\DynamicVaccum.Designer.cs">
+      <DependentUpon>DynamicVaccum.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\AssemblyInfo.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Controls\RbtInputState.resx">
+      <DependentUpon>RbtInputState.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Controls\RbtOutputState.resx">
+      <DependentUpon>RbtOutputState.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Controls\UCCylinder.resx">
+      <DependentUpon>UCCylinder.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Controls\UCVaccum.resx">
+      <DependentUpon>UCVaccum.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\AlarmPopup.resx">
+      <DependentUpon>AlarmPopup.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\DynamicCylinder.resx">
+      <DependentUpon>DynamicCylinder.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\DynamicVaccum.resx">
+      <DependentUpon>DynamicVaccum.cs</DependentUpon>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\CylinderHelperLib\CylinderHelperLib.csproj">
+      <Project>{aa1aefd8-2d4b-4131-9e46-ca1a8557f4f2}</Project>
+      <Name>CylinderHelperLib</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\ExceptionLib\ExceptionLib.csproj">
+      <Project>{5acfdeaf-7138-4b62-9efe-c614406208c5}</Project>
+      <Name>ExceptionLib</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Master.Configuration\Master.Configuration.csproj">
+      <Project>{8f03d7f2-5b0d-4e0f-9049-0bcce89c4c15}</Project>
+      <Name>Master.Configuration</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Master.SharedUtilities\Master.SharedUtilities.csproj">
+      <Project>{f3b92472-4861-451e-bcea-04f616621262}</Project>
+      <Name>Master.SharedUtilities</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\ServoFunctions\ServoFunctions.csproj">
+      <Project>{29e6607c-f2ba-49cd-ace7-a7968b2ef695}</Project>
+      <Name>ServoFunctions</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

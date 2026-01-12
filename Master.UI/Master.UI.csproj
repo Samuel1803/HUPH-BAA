@@ -1,0 +1,382 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{71D8323E-88A4-425F-8ABF-394E316F9A40}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>Master.UI</RootNamespace>
+    <AssemblyName>Master.UI</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="AdvMotAPI, Version=2.0.9.4, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\References\AdvMotAPI.dll</HintPath>
+    </Reference>
+    <Reference Include="Card, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\References\Card.dll</HintPath>
+    </Reference>
+    <Reference Include="CardDLL, Version=2.1.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\References\CardDLL.dll</HintPath>
+    </Reference>
+    <Reference Include="HCCard, Version=1.1.0.2, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\References\HCCard.dll</HintPath>
+    </Reference>
+    <Reference Include="HelperClassLib, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\References\HelperClassLib.dll</HintPath>
+    </Reference>
+    <Reference Include="IO_Stepper, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\References\IO_Stepper.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Buffers, Version=4.0.3.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Buffers.4.5.1\lib\net461\System.Buffers.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Memory, Version=4.0.1.2, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Memory.4.5.5\lib\net461\System.Memory.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Numerics" />
+    <Reference Include="System.Numerics.Vectors, Version=4.1.4.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Numerics.Vectors.4.5.0\lib\net46\System.Numerics.Vectors.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Runtime.CompilerServices.Unsafe, Version=6.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Runtime.CompilerServices.Unsafe.6.0.0\lib\net461\System.Runtime.CompilerServices.Unsafe.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Text.Encoding.CodePages, Version=9.0.0.5, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Text.Encoding.CodePages.9.0.5\lib\net462\System.Text.Encoding.CodePages.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web.DataVisualization" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+    <Reference Include="Transform_Language_Tool, Version=1.0.2.1, Culture=neutral, processorArchitecture=x86">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\References\Transform_Language_Tool.dll</HintPath>
+    </Reference>
+    <Reference Include="VaccumHelperLib, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\References\VaccumHelperLib.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Enum\LoginMode.cs" />
+    <Compile Include="GlobalVariable_MachineSpecific.cs" />
+    <Compile Include="Model\User.cs" />
+    <Compile Include="UIForms\UserForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UIForms\UserForm.Designer.cs">
+      <DependentUpon>UserForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UIHelper.cs" />
+    <Compile Include="UIGlobalVariable.cs" />
+    <Compile Include="GridView.cs" />
+    <Compile Include="SFC_PDCA.cs" />
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="UIForms\AlarmScreen.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UIForms\AlarmScreen.Designer.cs">
+      <DependentUpon>AlarmScreen.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UIForms\HomeScreen.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UIForms\HomeScreen.Designer.cs">
+      <DependentUpon>HomeScreen.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UIForms\Login.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UIForms\Login.Designer.cs">
+      <DependentUpon>Login.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UIForms\MainForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UIForms\MainForm.Designer.cs">
+      <DependentUpon>MainForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UIForms\ManualScreen.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UIForms\ManualScreen.Designer.cs">
+      <DependentUpon>ManualScreen.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UIForms\RecipieForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UIForms\RecipieForm.Designer.cs">
+      <DependentUpon>RecipieForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UIForms\Report_Screen.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UIForms\Report_Screen.Designer.cs">
+      <DependentUpon>Report_Screen.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UIForms\Settings.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UIForms\Settings.Designer.cs">
+      <DependentUpon>Settings.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <EmbeddedResource Include="UIForms\AlarmScreen.resx">
+      <DependentUpon>AlarmScreen.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UIForms\HomeScreen.resx">
+      <DependentUpon>HomeScreen.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UIForms\Login.resx">
+      <DependentUpon>Login.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UIForms\MainForm.resx">
+      <DependentUpon>MainForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UIForms\ManualScreen.resx">
+      <DependentUpon>ManualScreen.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UIForms\RecipieForm.resx">
+      <DependentUpon>RecipieForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UIForms\Report_Screen.resx">
+      <DependentUpon>Report_Screen.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UIForms\Settings.resx">
+      <DependentUpon>Settings.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UIForms\UserForm.resx">
+      <DependentUpon>UserForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="Data\AlarmInfo - Copy.csv">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+    <None Include="Data\AlarmInfo.csv">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+    <None Include="Data\AvailableDevices.csv">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+    <None Include="Data\AxisList.csv">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+    <None Include="Data\Config.csv">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+    <None Include="Data\InspectionModuleReceipe_Param.csv">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+    <None Include="Data\IOChecks.csv">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+    <None Include="Data\LightControl_Param.csv">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+    <None Include="Data\Motor_Param.csv">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+    <None Include="Data\PeelOffModuleReceipe_Param.csv" />
+    <None Include="Data\Pressing_Conveyor1Receipe_Param.csv" />
+    <None Include="Data\Pressing_Conveyor2Receipe_Param.csv" />
+    <None Include="Data\RoboReceipe_Param.csv">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+    <None Include="Data\SFC_PDCA\AE_LIMITS_CPK.csv">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+    <None Include="Data\SFC_PDCA\AE_LIMITS_GRR.csv">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+    <None Include="Data\SFC_PDCA\AE_LIMITS_PRODUCTION.csv">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+    <None Include="Data\ShuttlingModuleReceipe_Param.csv" />
+    <None Include="Data\XTHGantryReceipe_Param.csv" />
+    <None Include="Data\Users.csv">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+    <None Include="packages.config" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Data\config.txt">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Data\ConveyorStepper.xml">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Data\cylinders - Copy.xml">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Data\cylinders.xml">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Data\cylindersSample.xml">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Data\GantryStructure.xml">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Data\IPandPort_NumberList.xml">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Data\Settings\AE_LIMITS_CPK.xml">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Data\Settings\AE_LIMITS_GRR.xml">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Data\Settings\AE_LIMITS_PRODUCTION.xml">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Data\Settings\Axis_Parameters.xml">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Data\Settings\SerialComm_Settings.xml">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Data\Settings\SFC_PDCA.xml">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Data\Settings\TCPIP_Settings.xml">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Data\Settings\Vision_Settings.xml">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Data\Servos.xml">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Data\Steppers.xml">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Data\Vacuums.xml">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="ICO\signal_off.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="ICO\signal_on.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\cancel.png" />
+    <Content Include="Resources\HomeIcon_selection.png" />
+    <Content Include="Resources\mode.png" />
+    <Content Include="Resources\multiple-users-silhouette.png" />
+    <Content Include="Resources\padlock.png" />
+    <Content Include="Resources\user.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <WCFMetadata Include="Connected Services\" />
+  </ItemGroup>
+  <ItemGroup />
+  <ItemGroup>
+    <ProjectReference Include="..\CylinderHelperLib\CylinderHelperLib.csproj">
+      <Project>{aa1aefd8-2d4b-4131-9e46-ca1a8557f4f2}</Project>
+      <Name>CylinderHelperLib</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\ExceptionLib\ExceptionLib.csproj">
+      <Project>{5acfdeaf-7138-4b62-9efe-c614406208c5}</Project>
+      <Name>ExceptionLib</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Master.AlarmHandler\Master.AlarmHandler.csproj">
+      <Project>{8d25bee9-0017-40d1-b3a3-5db8c13d2152}</Project>
+      <Name>Master.AlarmHandler</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Master.Configuration\Master.Configuration.csproj">
+      <Project>{8F03D7F2-5B0D-4E0F-9049-0BCCE89C4C15}</Project>
+      <Name>Master.Configuration</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Master.Monitor\Master.Monitor.csproj">
+      <Project>{c0465c0d-909e-4738-b249-dd38104293a3}</Project>
+      <Name>Master.Monitor</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Master.Repository\Master.Repository.csproj">
+      <Project>{AE5A2A48-AA1A-401B-9853-E7A6F4A5CD15}</Project>
+      <Name>Master.Repository</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Master.Scheduler\Master.Scheduler.csproj">
+      <Project>{1110f892-db90-42aa-9bcf-d102e3be5471}</Project>
+      <Name>Master.Scheduler</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Master.SequenceHandler\Master.SequenceHandler.csproj">
+      <Project>{87289F32-B43F-413B-B7C2-88742E4AE2EF}</Project>
+      <Name>Master.SequenceHandler</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Master.SharedUtilities\Master.SharedUtilities.csproj">
+      <Project>{f3b92472-4861-451e-bcea-04f616621262}</Project>
+      <Name>Master.SharedUtilities</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Master.UI.Library\Master.UI.Library.csproj">
+      <Project>{01e4a716-a887-460e-be2a-f5c1991cbf09}</Project>
+      <Name>Master.UI.Library</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\ServoFunctions\ServoFunctions.csproj">
+      <Project>{29e6607c-f2ba-49cd-ace7-a7968b2ef695}</Project>
+      <Name>ServoFunctions</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

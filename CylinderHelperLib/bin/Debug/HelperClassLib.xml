@@ -1,0 +1,332 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>HelperClassLib</name>
+    </assembly>
+    <members>
+        <member name="M:HelperClassLib.GetDataFromHelper.GetDataFromXML(System.String)">
+            <summary>
+            Loads data from an XML file into a DataTable.
+            </summary>
+            <param name="filepath">The full path of the XML file.</param>
+            <returns>A DataTable containing the XML data, or an empty table if none found.</returns>
+        </member>
+        <member name="M:HelperClassLib.GetDataFromHelper.GetDataFromCSV(System.String)">
+            <summary>
+            Loads data from a CSV file into a DataTable.
+            </summary>
+            <param name="filepath">The full path of the CSV file.</param>
+            <returns>A DataTable containing the CSV data.</returns>
+        </member>
+        <member name="M:HelperClassLib.GetDataFromHelper.GetDataFromJSON(System.String)">
+            <summary>
+            Loads data from a JSON file into a DataTable.
+            </summary>
+            <param name="filepath">The full path of the JSON file.</param>
+            <returns>A DataTable containing the deserialized JSON data.</returns>
+        </member>
+        <member name="M:HelperClassLib.GetDataFromHelper.GetDataFromXLS(System.String)">
+            <summary>
+            Loads data from an Excel (.xls or .xlsx) file into a DataTable.
+            </summary>
+            <param name="filepath">The full path of the Excel file.</param>
+            <returns>A DataTable representing the first worksheet.</returns>
+        </member>
+        <member name="M:HelperClassLib.GetDataFromHelper.GetDataFromYAML(System.String)">
+            <summary>
+            Loads data from a YAML file into a DataTable.
+            </summary>
+            <param name="filepath">The full path of the YAML file.</param>
+            <returns>A DataTable containing the YAML data.</returns>
+        </member>
+        <member name="M:HelperClassLib.GetDataFromHelper.GetDataFromINI(System.String)">
+            <summary>
+            Loads data from an INI file into a DataTable.
+            Each row contains the section, key, and value.
+            </summary>
+            <param name="filePath">The full path of the INI file.</param>
+            <returns>A DataTable with columns: Section, Key, and Value.</returns>
+        </member>
+        <member name="M:HelperClassLib.HttpHelper.GetAsync(System.String)">
+            <summary>
+            Sends an asynchronous HTTP GET request to the specified URL.
+            </summary>
+            <param name="url">The target URL.</param>
+            <returns>The response content as a string.</returns>
+        </member>
+        <member name="M:HelperClassLib.HttpHelper.PostAsync(System.String,System.String)">
+            <summary>
+            Sends an asynchronous HTTP POST request with JSON content to the specified URL.
+            </summary>
+            <param name="url">The target URL.</param>
+            <param name="jsonContent">The JSON-formatted string to post.</param>
+            <returns>The response content as a string.</returns>
+        </member>
+        <member name="M:HelperClassLib.HttpHelper.PutAsync(System.String,System.String)">
+            <summary>
+            Sends an asynchronous HTTP PUT request with JSON content to the specified URL.
+            </summary>
+            <param name="url">The target URL.</param>
+            <param name="jsonContent">The JSON-formatted string to put.</param>
+            <returns>The response content as a string.</returns>
+        </member>
+        <member name="M:HelperClassLib.HttpHelper.DeleteAsync(System.String)">
+            <summary>
+            Sends an asynchronous HTTP DELETE request to the specified URL.
+            </summary>
+            <param name="url">The target URL.</param>
+            <returns>The response content as a string.</returns>
+        </member>
+        <member name="M:HelperClassLib.HttpHelper.SetDefaultRequestHeader(System.String,System.String)">
+            <summary>
+            Sets a default header to be included with every HTTP request.
+            </summary>
+            <param name="name">The name of the header.</param>
+            <param name="value">The value of the header.</param>
+        </member>
+        <member name="M:HelperClassLib.HttpHelper.SetAuthorizationHeader(System.String,System.String)">
+            <summary>
+            Sets the Authorization header for HTTP requests.
+            </summary>
+            <param name="scheme">The authorization scheme (e.g., "Bearer").</param>
+            <param name="parameter">The token or credentials.</param>
+        </member>
+        <member name="M:HelperClassLib.SocketClient.#ctor(System.String)">
+            <summary>
+            Initializes a new instance of the <see cref="T:HelperClassLib.SocketClient"/> class
+            using the specified connection string key, and loads the TCP/IP
+            settings (IP address and port) from the TCPIP_Settings.xml file
+            if it exists.
+            </summary>
+            <param name="Constring">
+            The connection string name used to look up the TCP/IP configuration
+            in the XML settings file.
+            </param>
+        </member>
+        <member name="M:HelperClassLib.SocketClient.BindConnectionDetails(System.String)">
+            <summary>
+            To Read the Ip Address based on the ConnectionStr which we give.
+            </summary>
+        </member>
+        <member name="P:HelperClassLib.SocketClient.IsConnected">
+            <summary>
+            Indicates whether the TCP client is still connected to the remote host.
+            This performs a safe socket check because TcpClient.Connected is not reliable after the initial connection.
+            </summary>
+        </member>
+        <member name="M:HelperClassLib.SocketClient.ConnectAsync">
+            <summary>
+            Asynchronously connects to a remote host using TCP.
+            </summary>        
+            <returns>True if connection is successful; otherwise, false.</returns>
+        </member>
+        <member name="M:HelperClassLib.SocketClient.Connect">
+            <summary>
+            Synchronously connects to a remote host using TCP.
+            </summary>      
+            <returns>True if connection is successful; otherwise, false.</returns>
+        </member>
+        <member name="M:HelperClassLib.SocketClient.CheckConnectionPing">
+            <summary>
+            CheckConnectStatus for the Selected TCPIP
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:HelperClassLib.SocketClient.GetNextDatafromQueue">
+            <summary>
+            Deque the Data One by one.
+            </summary>
+        </member>
+        <member name="M:HelperClassLib.SocketClient.SendAsync(System.String)">
+            <summary>
+            Asynchronously sends a message to the connected remote host.
+            </summary>
+            <param name="message">The message to send.</param>
+            <returns>True if message is sent successfully; otherwise, false.</returns>
+        </member>
+        <member name="M:HelperClassLib.SocketClient.Send(System.String)">
+            <summary>
+            Synchronously sends a message to the connected remote host.
+            </summary>
+            <param name="message">The message to send.</param>
+            <returns>True if message is sent successfully; otherwise, false.</returns>
+        </member>
+        <member name="M:HelperClassLib.SocketClient.ReceiveAsync(System.Int32)">
+            <summary>
+            Asynchronously receives a message from the remote host.
+            </summary>
+            <param name="bufferSize">The size of the buffer used for receiving data. Default is 1024 bytes.</param>
+            <returns>The received message as a string; null if an error occurs.</returns>
+        </member>
+        <member name="M:HelperClassLib.SocketClient.ClearRcvdDta">
+            <summary>
+            Clear the REceived Buffer which already Available
+            </summary>
+        </member>
+        <member name="M:HelperClassLib.SocketClient.Receive(System.Int32)">
+            <summary>
+            Synchronously receives a message from the remote host.
+            </summary>
+            <param name="bufferSize">The size of the buffer used for receiving data. Default is 1024 bytes.</param>
+            <returns>The received message as a string; null if an error occurs.</returns>
+        </member>
+        <member name="M:HelperClassLib.SocketClient.Disconnect">
+            <summary>
+            Closes the current network stream and TCP client connection.
+            </summary>
+        </member>
+        <member name="F:HelperClassLib.SocketClient._disposed">
+            <summary>
+            Disposes the SocketClient by closing the connection and releasing resources.
+            </summary>
+        </member>
+        <member name="M:HelperClassLib.SocketClient.SendAndReceiveAsync(System.String,System.Int32,System.Int32)">
+            <summary>
+            Send the Data And Receive at Particular Time Sec . Time Sec is passed as a Parametter
+            <param name="val">Pass the Sent String.</param>
+            <param name="timeoutMs">Pass the Time for receive string timeout.</param>
+            <param name="pollIntervalMs">interval for timesec</param>
+            </summary>
+        </member>
+        <member name="M:HelperClassLib.SocketClient.TCPTrigger(System.String,System.Int32,System.Int32,System.Int32)">
+            <summary>
+            Trigger the Passing TCPIP Command with particular count and TimeSec
+            <param name="trigger_cmd">Pass the Command To Send.</param>
+            <param name="trigger_retry_count">Pass the retry count of Tcptrigger</param>
+            <param name="timeoutMs">Pass the Time for receive string timeout.</param>
+            <param name="pollIntervalMs">interval for timesec</param>
+            </summary>
+        </member>
+        <member name="M:HelperClassLib.SocketClient.RobotSendandReceivesync(System.String,System.Int32,System.Boolean,System.Boolean,System.Int32,System.Int32)">
+            <summary>
+            Robot Send and recieve cmd task
+            </summary>
+            <param name="val"></param>
+            <param name="trigger_retry_count"></param>
+            <param name="Calib_mode"></param>
+            <param name="timeoutMs"></param>
+            <param name="pollIntervalMs"></param>
+            <param name="return_resp"></param>
+            <returns></returns>
+        </member>
+        <member name="M:HelperClassLib.SocketClient.RobotSendandReceiveAsync(System.String,System.Int32,System.Boolean,System.Boolean,System.Int32,System.Int32)">
+            <summary>
+            Robot Send and recieve cmd task
+            </summary>
+            <param name="val"></param>
+            <param name="trigger_retry_count"></param>
+            <param name="Calib_mode"></param>
+            <param name="timeoutMs"></param>
+            <param name="pollIntervalMs"></param>
+            <param name="return_resp"></param>
+            <returns></returns>
+        </member>
+        <member name="M:HelperClassLib.SocketClient.SplitOutputString(System.String)">
+            <summary>
+            Split the Output String
+            </summary>
+            <param name="resp"></param>
+            <returns></returns>
+        </member>
+        <member name="M:HelperClassLib.SqlHelper.#ctor(System.String)">
+            <summary>
+            Initializes a new instance of the <see cref="T:HelperClassLib.SqlHelper"/> class with the specified connection string.
+            Automatically opens the SQL connection upon instantiation.
+            </summary>
+            <param name="connectionString">The connection string used to establish the SQL connection.</param>
+        </member>
+        <member name="M:HelperClassLib.SqlHelper.OpenConnection">
+            <summary>
+            Opens a new SQL database connection using the provided connection string.
+            </summary>
+            <returns>True if the connection is opened successfully; otherwise, false.</returns>
+        </member>
+        <member name="M:HelperClassLib.SqlHelper.GetDataTable(System.String,System.Data.CommandType,System.Data.SqlClient.SqlParameter[])">
+            <summary>
+            Executes a SQL query and returns the result as a DataTable.
+            </summary>
+            <param name="query">The SQL query to execute.</param>
+            <param name="commandType">The type of command (Text, StoredProcedure, etc.).</param>
+            <param name="parameters">Optional SQL parameters for the query.</param>
+            <returns>DataTable containing the result set; empty table if an error occurs.</returns>
+        </member>
+        <!-- Badly formed XML comment ignored for member "M:HelperClassLib.SqlHelper.GetDataSet(System.String,System.Data.CommandType,System.Data.SqlClient.SqlParameter[])" -->
+        <member name="M:HelperClassLib.SqlHelper.ExecuteNonQuery(System.String,System.Data.CommandType,System.Data.SqlClient.SqlParameter[])">
+            <summary>
+            Executes a SQL command that does not return any data (e.g., INSERT, UPDATE, DELETE).
+            </summary>
+            <param name="query">The SQL command to execute.</param>
+            <param name="commandType">The type of command (Text, StoredProcedure, etc.).</param>
+            <param name="parameters">Optional SQL parameters for the command.</param>
+            <returns>The number of rows affected; -1 if an error occurs.</returns>
+        </member>
+        <member name="M:HelperClassLib.SqlHelper.ExecuteScalar(System.String,System.Data.CommandType,System.Data.SqlClient.SqlParameter[])">
+            <summary>
+            Executes a SQL query and returns a single value (first row, first column).
+            </summary>
+            <param name="query">The SQL query to execute.</param>
+            <param name="commandType">The type of command (Text, StoredProcedure, etc.).</param>
+            <param name="parameters">Optional SQL parameters for the query.</param>
+            <returns>The first value from the result set; null if an error occurs.</returns>
+        </member>
+        <member name="M:HelperClassLib.SqlHelper.ExecuteReader(System.String,System.Data.CommandType,System.Data.SqlClient.SqlParameter[])">
+            <summary>
+            Executes a SQL query and returns a SqlDataReader for reading results sequentially.
+            Note: Connection is closed automatically when the reader is closed.
+            </summary>
+            <param name="query">The SQL query to execute.</param>
+            <param name="commandType">The type of command (Text, StoredProcedure, etc.).</param>
+            <param name="parameters">Optional SQL parameters for the query.</param>
+            <returns>SqlDataReader containing the result set; null if an error occurs.</returns>
+        </member>
+        <member name="M:HelperClassLib.SqlHelper.CloseConnection">
+            <summary>
+            Closes the active SQL database connection if it is open.
+            </summary>
+            <returns>True if the connection is closed successfully; otherwise, false.</returns>
+        </member>
+        <member name="F:HelperClassLib.SqlHelper._disposed">
+            <summary>
+            Releases the SQL connection resources.
+            </summary>
+        </member>
+        <member name="T:HelperClassLib.SqlUtility">
+            <summary>
+            Provides helper methods for executing SQL operations such as scalar queries,
+            data retrieval, and non-query commands. Supports both text queries and stored procedures.
+            </summary>
+        </member>
+        <member name="M:HelperClassLib.SqlUtility.Initialize(System.String)">
+            <summary>
+            Initializes the SQL utility with a connection string.
+            </summary>
+            <param name="connectionString">The database connection string.</param>
+        </member>
+        <member name="M:HelperClassLib.Utility.GenerateDataTableFromXml(System.String,System.String,System.String)">
+            <summary>
+            To get the config xml values in DataTable
+            </summary>
+            <param name="filePath">Path of the Config.xml</param>
+            <param name="requiredBaseNode">Pass the tree Node you want example //Cylinders//CylConfig</param>
+            <param name="nodeName">Pass the respective node name ex.CylConfig in <Cylinders><CylConfig /></Cylinders></param>
+            <returns>Returns Datatable</returns>
+        </member>
+        <member name="M:HelperClassLib.Utility.GetRequiredNode(System.String,System.String)">
+            <summary>
+            To retrieve the specified xml node
+            </summary>
+            <param name="filePath">Path of the Config.xml</param>
+            <param name="requiredNode">Node you want to retrieve</param>
+            <returns></returns>
+        </member>
+        <member name="M:HelperClassLib.Utility.GetAttributeValue(System.String,System.String,System.String)">
+            <summary>
+            To retrieve the specific attribute of the required xml node
+            </summary>
+            <param name="filePath">Path of the Config.xml</param>
+            <param name="requiredNode">Node you want to retrieve</param>
+            <param name="attributeName">Pass the attribute which value is needed</param>
+            <returns></returns>
+        </member>
+    </members>
+</doc>

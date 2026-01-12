@@ -1,0 +1,29 @@
+﻿<Project Sdk="WixToolset.Sdk/6.0.2">
+  <PropertyGroup>
+    <OutputType>Package</OutputType>
+    <OutputName>TealMaster</OutputName>
+  </PropertyGroup>
+  <Target Name="HarvestBin" BeforeTargets="Build">
+    <Message Text="Harvesting application binaries from $(AppBinDir)" Importance="high" />
+    <Exec Command="&quot;C:\Program Files\WiX Toolset v6.0\bin\x64\heat.exe&quot; dir &quot;..\Master.UI\bin\Debug&quot; -cg BinFiles -dr INSTALLFOLDER -gg -srd -scom -sreg -var var.SourceDir -out BinFiles.wxs" />
+  </Target>
+  <Target Name="ReadVersionNumber" BeforeTargets="BeforeBuild">
+    <ReadLinesFromFile File="$(ProjectDir)VersionInfo.txt">
+      <Output TaskParameter="Lines" PropertyName="BuildNumber" />
+    </ReadLinesFromFile>
+    <PropertyGroup>
+      <DefineConstants>SourceDir=$(ProjectDir)..\Master.UI\bin\$(Configuration);BuildVersion=$(BuildNumber)</DefineConstants>
+    </PropertyGroup>
+    <Message Text="Using Build Number: $(BuildNumber)" Importance="high" />
+  </Target>
+  <Target Name="IncrementBuildNumber" AfterTargets="Build">
+    <PropertyGroup>
+      <NewBuildNumber>$([MSBuild]::Add($(BuildNumber), 1))</NewBuildNumber>
+    </PropertyGroup>
+    <WriteLinesToFile File="$(ProjectDir)VersionInfo.txt" Lines="$(NewBuildNumber)" Overwrite="true" />
+    <Message Text="Build number incremented to: $(NewBuildNumber)" Importance="high" />
+  </Target>
+  <ItemGroup>
+    <Content Include="VersionInfo.txt" />
+  </ItemGroup>
+</Project>

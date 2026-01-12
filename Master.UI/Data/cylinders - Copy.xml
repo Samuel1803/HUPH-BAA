@@ -1,0 +1,4 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Cylinders>
+	<Cylinder CylinderConfig="Cylinder1" ValveType="1" CylinderName="Cylinder 1" SenseExtendEnumName="Back_Dr_E_Stop" SenseExtendInputAddress="X1_00" SenseRetractEnumName="Back_Dr_E_Stop" SenseRetractInputAddress="X1_01" ValveExtendEnumName="Screw_Nut1_Start_Tight" ValveExtendOutputAddress="Y102_0" ValveRetractEnumName="Screw_Nut1_Start_Tight" ValveRetractOutputAddress="Y102_0" TimeoutSec="3" StableCountTime="5" ValveActionTime="100" LabelSafetoExtend="SafeExtend" LabelSafetoRetract="SafeRetract" ExtendReedButton="" ExtendCoilButton="Work" RetractCoilButton="Home" RetractReedButton="" SafeToExtendButton="" SafeToRetractButton="" EnableExtendReedButton="TRUE" EnableExtendCoilButton="TRUE" EnableRetractCoilButton="TRUE" EnableRetractReedButton="TRUE" EnableSafeToExtendButton="TRUE" EnableSafeToRetractButton="TRUE" EnableAllButtons="TRUE" ></Cylinder>
+</Cylinders>

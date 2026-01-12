@@ -1,0 +1,8 @@
+﻿<Wix xmlns="http://wixtoolset.org/schemas/v4/wxs">
+	<Package Id="TODO_Manufacturer.Master.Installer" Name="Master" Manufacturer="Teal" Version="1.0.0.$(var.BuildVersion)">
+		<MajorUpgrade DowngradeErrorMessage="!(loc.DowngradeError)" />
+		<Feature Id="Main">
+			<ComponentGroupRef Id="BinFiles" />
+		</Feature>
+	</Package>
+</Wix>

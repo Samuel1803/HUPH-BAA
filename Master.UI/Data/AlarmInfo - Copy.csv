@@ -1,0 +1,198 @@
+AlarmCode,AlarmGroup,AlarmMessage,AlarmComment,
+1,E001,Err.01,Emg_Pressed_Error ,
+2,E002,Err.01,SafetyDoor_open_Error ,
+3,E003,Err.01,MainAir_FB_Error ,
+4,E004,Err.01,X1_Move_cmd_Error ,
+5,E005,Err.01,Y1_Move_cmd_Error ,
+6,E006,Err.01,Z1_Move_cmd_Error ,
+7,E007,Err.01,R1_Move_cmd_Error ,
+8,E008,Err.01,T1_Move_cmd_Error ,
+9,E009,Err.01,LhHSG_Move_cmd_Error ,
+10,E010,Err.01,RhHSG_Move_cmd_Error ,
+11,E011,Err.01,RhLoad_Move_cmd_Error ,
+12,E012,Err.01,RhUnLoad_Move_cmd_Error ,
+13,E013,Err.01,LhLoad_Move_cmd_Error ,
+14,E014,Err.01,LhUnLoad_Move_cmd_Error ,
+15,E015,Err.01,Homing_TimeOut_Error ,
+16,E016,Err.01,Stopper1Cyl_Up_Timeout_Error ,
+17,E017,Err.01,Stopper1Cyl_Dn_Timeout_Error ,
+18,E018,Err.01,Stopper2Cyl_Up_Timeout_Error ,
+19,E019,Err.01,Stopper2Cyl_Dn_Timeout_Error ,
+20,E020,Err.01,Stopper3Cyl_Up_Timeout_Error ,
+21,E021,Err.01,Stopper3Cyl_Dn_Timeout_Error ,
+22,E022,Err.01,Stopper4Cyl_Up_Timeout_Error ,
+23,E023,Err.01,Stopper4Cyl_Dn_Timeout_Error ,
+24,E024,Err.01,Stopper5Cyl_Up_Timeout_Error ,
+25,E025,Err.01,Stopper5Cyl_Dn_Timeout_Error ,
+26,E026,Err.01,Locking1Cyl_Up_Timeout_Error ,
+27,E027,Err.01,Locking1Cyl_Dn_Timeout_Error ,
+28,E028,Err.01,Locking2Cyl_Up_Timeout_Error ,
+29,E029,Err.01,Locking2Cyl_Dn_Timeout_Error ,
+30,E030,Err.01,Locking3Cyl_Up_Timeout_Error ,
+31,E031,Err.01,Locking3Cyl_Dn_Timeout_Error ,
+32,E032,Err.01,Locking4Cyl_Up_Timeout_Error ,
+33,E033,Err.01,Locking4Cyl_Dn_Timeout_Error ,
+34,E034,Err.01,ScanCyl_Up_Timeout_Error ,
+35,E035,Err.01,ScanCyl_Dn_Timeout_Error ,
+36,E036,Err.01,X1_axis_movement_failed ,
+37,E037,Err.01,Y1_axis_movement_failed ,
+38,E038,Err.01,Z1_axis_movement_failed ,
+39,E039,Err.01,R1_axis_movement_failed ,
+40,E040,Err.01,T1_axis_movement_failed ,
+41,E041,Err.01,LhHSG_axis_movement_failed ,
+42,E042,Err.01,RhHSG_axis_movement_failed ,
+43,E043,Err.01,RhLoad_axis_movement_failed ,
+44,E044,Err.01,LhLoad_axis_movement_failed ,
+45,E045,Err.01,RhUnLoad_axis_movement_failed ,
+46,E046,Err.01,LhUnLoad_axis_movement_failed ,
+47,E047,Err.01,X1_Positive_limit_Reached_Error ,
+48,E048,Err.01,X1_Negative_limit_Reached_Error ,
+49,E049,Err.02,Y1_Positive_limit_Reached_Error ,X1-02
+50,E050,Err.02,Y1_Negative_limit_Reached_Error ,X1-00
+51,E051,Err.02,Z1_Positive_limit_Reached_Error ,X1-07
+52,E052,Err.02,Z1_Negative_limit_Reached_Error ,X1-08
+53,E053,Err.02,X1_Maximum_MM_Reached_Error ,X1-09
+54,E054,Err.02,X1_Minimum_MM_Reached_Error ,X1-10
+55,E055,Err.02,Y1_Maximum_MM_Reached_Error ,X1-11
+56,E056,Err.02,Y1_Minimum_MM_Reached_Error ,X1-12
+57,E057,Err.02,Z1_Maximum_MM_Reached_Error ,X1-13
+58,E058,Err.02,Z1_Minimum_MM_Reached_Error ,X1-14
+59,E059,Err.02,R1_Maximum_deg_Reached_Error ,X1-15
+60,E060,Err.02,R1_Minimum_deg_Reached_Error ,X1-16
+61,E061,Err.02,ProgramException_Error ,X1-17
+62,E062,Err.02,Motion_Time_out_Error ,X1-18
+63,E063,Err.02,Loadcell1_range_excided ,X1-19
+64,E064,Err.02,Loadcell2_range_excided ,X1-20
+65,E065,Err.02,Loadcell3_range_excided ,X1-21
+66,E066,Err.02,Feeder_Error ,X1-22
+67,E067,Err.02,X1_Drive_Error ,X1-23
+68,E068,Err.02,Y1_Drive_Error ,X1-24
+69,E069,Err.02,Z1_Drive_Error ,X1-25
+70,E070,Err.02,R1_Drive_Error ,X1-26
+71,E071,Err.02,X_Homing_cmd_Error ,X2-02
+72,E072,Err.02,Y_Homing_cmd_Error ,X2-03
+73,E073,Err.02,Z_Homing_cmd_Error ,X2-04
+74,E074,Err.02,R_Homing_cmd_Error ,X2-05
+75,E075,Err.02,Z1_Homing_cmd_Error ,X2-06
+76,E076,Err.02,Z2_Homing_cmd_Error ,X2-07
+77,E077,Err.02,Z3_Homing_cmd_Error ,X2-08
+78,E078,Err.02,Z4_Homing_cmd_Error ,X2-09
+79,E079,Err.02,X_Servo_On_cmd_Error ,X2-10
+80,E080,Err.02,Y_Servo_On_cmd_Error ,X2-11
+81,E081,Err.02,Z_Servo_On_cmd_Error ,X2-12
+82,E082,Err.02,R_Servo_On_cmd_Error ,X2-13
+83,E083,Err.02,Z1_Servo_On_cmd_Error ,X2-14
+84,E084,Err.02,Z2_Servo_On_cmd_Error ,X2-15
+85,E085,Err.02,Z3_Servo_On_cmd_Error ,X2-16
+86,E086,Err.02,Z4_Servo_On_cmd_Error ,X2-17
+87,E087,Err.02,N1_PressForce_TooLarge ,X3-21
+88,E088,Err.02,N1_PressForce_Reached_MaxLit ,X3-22
+89,E089,Err.02,N1_PressForce_Reached_MinLit ,X3-23
+90,E090,Err.02,CCD3camera_imagestorage_Command_returns_timeout ,X3-24
+91,E091,Err.02,CCD2_camera_did_not_return_data_after_sending_the_vehicle_positioning_command ,X2-19
+92,E092,Err.02,CCD1_camera_does_not_return_data_after_sending_nozzle_positioning_command ,X2-21
+93,E093,Err.02,Trns_Fixture_locking_pressure_Reach_Max ,X3-13
+94,E094,Err.02,Trns_Fixture_locking_pressure_Reach_Min ,X3-14
+95,E095,Err.02,Trns_Fixture_Placing_pressure_Reach_Max ,X3-15
+96,E096,Err.02,Trns_Fixture_Placing_pressure_Reach_Min ,X3-16
+97,E097,Err.02,Trns_Fixture_loading_Errror ,
+98,E098,Err.02,Trns_Fixture_Gantry_Position_cylinder_Time_out_Error ,
+99,E099,Err.02,Trns_Fixture_Robot_Position_cylinder_Time_out_Error ,
+100,E100,Err.02,CCD2_camera_does_not_return_data_after_sending_Cam2Locate_Button_Bore_command ,
+101,E101,Err.02,CCD3_camera_does_not_return_data_after_sending_check_flex_tilt_angle_command ,
+102,E102,Err.02,CCD4_camera_does_not_return_data_after_sending_Cam4_Locate_flextip_command ,
+103,E103,Err.02,Tray_Input_Timeout_Error ,
+104,E104,Err.02,PDCA_is_not_connected ,
+105,E105,Err.02,Rotat_Unit_1_Pallet_Clamping_LH_Cyl_Unlock_X4_04_Time_out_error ,
+106,E106,Err.02,Rotat_Unit_1_Pallet_Lifting_Cyl_Dwn_X4_08_Time_out_error ,
+107,E107,Err.02,I10_Rotat_Unit_2_Pallet_Lifting_Cyl_Up_X4_16_Time_out_error ,
+108,E108,Err.02,I10_Rotat_Unit_2_Pallet_Clamping_RH_Cyl_Unlock_X4_15_Time_out_error ,
+109,E109,Err.02,I10_Rotat_Unit_2_Pallet_Lifting_Cyl_Dwn_X4_17_Time_out_error ,
+110,E110,Err.02,I10_Rotat_Unit_1_Pallet_Lifting_Cyl_Up_X4_07_Time_out_error ,
+111,E111,Err.02,Y_Axis_Not_Reaching_To_TrayPosition,
+112,E112,Err.02,Y_axis_and_X_Axis_Photo_Position_Reaching_Timeout_Error,
+113,E113,Err.02,Y_axis_and_X_Axis_ButtonPicking_Position_Reaching_Timeout_Error,
+114,E114,Err.02,NozzeGripper_Open_TimeoutError,
+115,E115,Err.02,NozzeGripper_Close_TimeoutError,
+116,E116,Err.02,Robot_Safe_CommandFailure,
+117,E117,Err.02,Send_RobotLH_SQ1_Send_Command_Failure,
+118,E118,Err.02,Send_RobotLH_SQ2_Send_Command_Failure,
+119,E119,Err.02,Send_RobotLH_SQ3_Send_Command_Failure,
+120,E120,Err.02,Send_RobotLH_SQ4_Send_Command_Failure,
+121,E121,Err.02,Send_RobotLH_SQ5_Send_Command_Failure,
+122,E122,Err.02,Send_RobotLH_SQ6_Send_Command_Failure,
+123,E123,Err.02,Send_RobotRH_SQ1_Send_Command_Failure,
+124,E124,Err.02,Send_RobotRH_SQ2_Send_Command_Failure,
+125,E125,Err.02,Send_RobotRH_SQ3_Send_Command_Failure,
+126,E126,Err.02,Send_RobotRH_SQ4_Send_Command_Failure,
+127,E127,Err.02,Send_RobotRH_SQ5_Send_Command_Failure,
+128,E128,Err.02,Send_RobotRH_SQ6_Send_Command_Failure,
+129,E129,Err.02,Robot_LH_SQ1_Receive_Command_Failure,
+130,E130,Err.02,Robot_LH_SQ2_Receive_Command_Failure,
+131,E131,Err.02,Robot_LH_SQ3_Receive_Command_Failure,
+132,E132,Err.02,Robot_LH_SQ4_Receive_Command_Failure,
+133,E133,Err.02,Robot_LH_SQ5_Receive_Command_Failure,
+134,E134,Err.02,Robot_LH_SQ6_Receive_Command_Failure,
+135,E135,Err.02,Robot_RH_SQ1_Receive_Command_Failure,
+136,E136,Err.02,Robot_RH_SQ2_Receive_Command_Failure,
+137,E137,Err.02,Robot_RH_SQ3_Receive_Command_Failure,
+138,E138,Err.02,Robot_RH_SQ4_Receive_Command_Failure,
+139,E139,Err.02,Robot_RH_SQ5_Receive_Command_Failure,
+140,E140,Err.02,Robot_RH_SQ6_Receive_Command_Failure,
+141,E141,Err.02,Robot_LH_TossingSQ_Receive_Command_Failure,
+142,E142,Err.02,Robot_LH_TossingSQ_Send_Command_Failure,
+143,E143,Err.02,Robot_RH_TossingSQ_Receive_Command_Failure,
+144,E144,Err.02,Robot_RH_TossingSQ_Send_Command_Failure,
+145,E145,Err.02,Ring_Light_Mov_Cyl_Work_Convy_2_Dwn_X5_08_DownPosition_Timeout_Error,
+146,E146,Err.02,Ring_Light_Mov_Cyl_Work_Convy_2_Dwn_X5_07_upPosition_Timeout_Error,
+147,E147,Err.02,I10_Robot_1_to_Ipc_Fb_X5_11_Feedback_Timeout_Error,
+148,E148,Err.02,I10_Tray_Trans_Slide_1_Position_load_Feed_1_X1_01_Feedback_Timeout_Error,
+149,E149,Err.02,I10_Tray_load_Feed_1_Tray_Pick_LH_Cyl_Dwn_X0_29_Feedback_Timeout_Error,
+150,E150,Err.02,I10_Tray_load_Feed_1_Tray_Pick_LH_Cyl_Up_X0_28_Feedback_Timeout_Error,
+151,E151,Err.02,I10_Tray_Trans_Slide_1_Position_Unload_Feed_1_X1_02_Feedback_Timeout_Error,
+152,E152,Err.02,I10_Tray_Unload_Feed_1_Tray_Pick_LH_Cyl_Up_X1_10_Feedback_Timeout_Error,
+153,E153,Err.02,I10_Tray_Unload_Feed_1_Tray_Pick_LH_Cyl_Dwn_X1_11_Feedback_Timeout_Error,
+154,E154,Err.02,I10_Tray_Trans_Slide_2_Position_Unload_Feed_2_X2_05_Feedback_Timeout_Error,
+155,E155,Err.02,I10_Tray_load_Feed_2_Tray_Pick_LH_Cyl_Up_X1_31_Feedback_Timeout_Error,
+156,E156,Err.02,I10_Tray_Trans_Slide_2_Position_load_Feed_2_X2_04_Feedback_Timeout_Error,
+157,E157,Err.02,I10_Tray_Unload_Feed_2_Tray_Pick_LH_Cyl_Up_X2_13_Feedback_Timeout_Error,
+158,E158,Err.02,I10_Tray_Unload_Feed_2_Tray_Pick_LH_Cyl_Dwn_X2_14_Feedback_Timeout_Error,
+159,E159,Err.02,I10_Tray_load_Feed_2_Tray_Pick_LH_Cyl_Dwn_X2_00_Feedback_Timeout_Error,
+160,E160,Err.02,I10_Tray_load_Feed_2_Draw_Lock_Cyl_Dwn_X1_22_Feedback_Timeout_Error,
+161,E161,Err.02,I10_Tray_Unload_Feed_2_Draw_Lock_Cyl_Dwn_X2_12_Timeout_Error,
+162,E162,Err.02,I10_Tray_load_Feed_1_Draw_Lock_Cyl_Dwn_X0_19_Timeout_Error,
+163,E163,Err.02,I10_Tray_Unload_Feed_1_Draw_Lock_Cyl_Dwn_X1_09_Timeout_Error,
+164,E164,Err.02,I10_Tray_load_Feed_2_Draw_Lock_Cyl_Up_X1_21_Feedback_Timeout_Error,
+165,E165,Err.02,I10_Tray_Unload_Feed_2_Draw_Lock_Cyl_Up_X2_11_Timeout_Error,
+166,E166,Err.02,I10_Tray_load_Feed_1_Draw_Lock_Cyl_Up_X0_18_Timeout_Error,
+167,E167,Err.02,I10_Tray_Unload_Feed_1_Draw_Lock_Cyl_Up_X1_08_Timeout_Error,
+168,E168,Err.02,I10_Ring_Light_Mov_Cyl_Work_Convy_1_Dwn_X5_06_Downposition_Timeout_Error,
+169,E169,Err.02,I10_Ring_Light_Mov_Cyl_Work_Convy_1_Dwn_X5_05_upposition_Timeout_Error,
+170,E170,Err.02,RH_ROBOT_FlipperFeedback_Ready_to_Place_command_TimeoutError,
+171,E171,Err.02,LH_ROBOT_FlipperFeedback_Ready_to_Place_command_TimeoutError,
+172,E172,Err.02,RH_Robot_Safecommand_Return_Failure,
+173,E173,Err.02,Waiting_For_Robot_Position_Timeout_Error,
+174,E174,Err.02,I10_Rotat_Unit_1_Pallet_Lifting_Cyl_Up_X4_07_UP_POSITION_Timeout_Error,
+175,E175,Err.02,I10_Rotat_Unit_1_Pallet_Lifting_Cyl_Down_X4_08_Down_POSITION_Timeout_Error,
+176,E176,Err.02,I10_Rotat_Unit_1_Pallet_Clamping_LH_Cyl_Unlock_X4_04_Timeout_Error,
+177,E177,Err.02,I10_Rotat_Unit_1_Pallet_Clamping_LH_Cyl_lock_X4_05_Timeout_Error,
+178,E178,Err.02,I10_Rotat_Unit_2_Pallet_Lifting_Cyl_Up_X4_16_Timeout_Error,
+179,E179,Err.02,I10_Rotat_Unit_2_Pallet_Lifting_Cyl_Down_X4_17_Timeout_Error,
+180,E180,Err.03,InspectionPosition_Reaching_TimeoutError,
+181,E181,Err.04, LH_Robot_AUTO_MODE_SendingFailure,
+182,E182,Err.05, LH_Robot_MANUAL_MODE_SendingFailure,
+183,E183,Err.06, LH_Robot_CALIBRATION_MODE_SendingFailure,
+184,E184,Err.07, LH_Robot_RECIPE_MOD_SendingFailure,
+185,E185,Err.08, LH_Robot_AUTOCOMPENSATION_MODE_SendingFailure,
+186,E186,Err.09, LH_Robot_INITIALIZATION_MODE_SendingFailure,
+187,E187,Err.10, RH_Robot_AUTO_MODE_SendingFailure,
+188,E188,Err.11, RH_Robot_MANUAL_MODE_SendingFailure,
+189,E189,Err.12, RH_Robot_CALIBRATION_MODE_SendingFailure,
+190,E190,Err.13, RH_Robot_RECIPE_MOD_SendingFailure,
+191,E191,Err.14, RH_Robot_AUTOCOMPENSATION_MODE_SendingFailure,
+192,E192,Err.15, RH_Robot_INITIALIZATION_MODE_SendingFailure,
+193,E193,Err.16,Button_Picking_Timeout_Error,
+194,E194,Err.17,Robot_Receive_TimeOut_Error,
+195,E195,Err.18,Robot_Alarm_Error,
+196,E196,Err.19,Motion_Card_not_open,
+197,E197,Err.20,TotalAlarm,

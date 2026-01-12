@@ -1,0 +1,4 @@
+Position,X,X-Vel (mm),X-Axis Acc (mm/s),X-Axis De-Acc,Y,Y-Vel (mm),Y-Axis Acc (mm/s),Y-Axis De-acc,Z,Z-Vel (mm),Z-Axis Acc (mm/s),Z-Axis De-acc
+SafePosition,0,0,0,0,0,0,0,0,0,0,0,0
+Conveyor1,0,0,0,0,0,0,0,0,0,0,0,0
+Conveyor2,0,0,0,0,200,0,0,0,0,0,0,0

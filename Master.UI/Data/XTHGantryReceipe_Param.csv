@@ -1,0 +1,13 @@
+Position,X,X-Vel (mm),X-Axis Acc (mm/s),X-Axis De-Acc,Y,Y-Vel (mm),Y-Axis Acc (mm/s),Y-Axis De-acc,Z,Z-Vel (mm),Z-Axis Acc (mm/s),Z-Axis De-acc
+SafePosition,0,0,0,0,0,0,0,0,0,0,0,0
+PickingPosition1,5,0,0,0,0,0,0,0,0,0,0,0
+PickingPosition2,25,0,0,0,0,0,0,0,0,0,0,0
+PickingPosition3,45,0,0,0,0,0,0,0,0,0,0,0
+PickingPosition4,65,0,0,0,0,0,0,0,0,0,0,0
+PlacingPosition1,200,0,0,0,0,0,0,0,0,0,0,0
+PlacingPosition2,200,0,0,0,0,0,0,0,0,0,0,0
+PlacingPosition3,200,0,0,0,0,0,0,0,0,0,0,0
+PlacingPosition4,200,0,0,0,0,0,0,0,0,0,0,0
+PeelOffStart,85,0,0,0,0,0,0,0,0,0,0,0
+PeelOffEnd,95,0,0,0,0,0,0,0,0,0,0,0
+Rejection,75,0,0,0,0,0,0,0,0,0,0,0

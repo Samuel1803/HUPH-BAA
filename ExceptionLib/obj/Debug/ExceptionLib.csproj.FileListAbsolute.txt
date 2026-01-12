@@ -1,0 +1,60 @@
+C:\Users\Admin\Downloads\MasterLIBsource-master (1)\MasterLIBsource-master\ExceptionLib\bin\Debug\ExceptionLib.dll
+C:\Users\Admin\Downloads\MasterLIBsource-master (1)\MasterLIBsource-master\ExceptionLib\bin\Debug\ExceptionLib.pdb
+C:\Users\Admin\Downloads\MasterLIBsource-master (1)\MasterLIBsource-master\ExceptionLib\bin\Debug\EPPlus.dll
+C:\Users\Admin\Downloads\MasterLIBsource-master (1)\MasterLIBsource-master\ExceptionLib\bin\Debug\HelperClassLib.dll
+C:\Users\Admin\Downloads\MasterLIBsource-master (1)\MasterLIBsource-master\ExceptionLib\bin\Debug\ExcelDataReader.dll
+C:\Users\Admin\Downloads\MasterLIBsource-master (1)\MasterLIBsource-master\ExceptionLib\bin\Debug\ExcelDataReader.DataSet.dll
+C:\Users\Admin\Downloads\MasterLIBsource-master (1)\MasterLIBsource-master\ExceptionLib\bin\Debug\YamlDotNet.dll
+C:\Users\Admin\Downloads\MasterLIBsource-master (1)\MasterLIBsource-master\ExceptionLib\bin\Debug\Newtonsoft.Json.dll
+C:\Users\Admin\Downloads\MasterLIBsource-master (1)\MasterLIBsource-master\ExceptionLib\bin\Debug\System.Memory.dll
+C:\Users\Admin\Downloads\MasterLIBsource-master (1)\MasterLIBsource-master\ExceptionLib\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\Admin\Downloads\MasterLIBsource-master (1)\MasterLIBsource-master\ExceptionLib\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\Admin\Downloads\MasterLIBsource-master (1)\MasterLIBsource-master\ExceptionLib\bin\Debug\System.Buffers.dll
+C:\Users\Admin\Downloads\MasterLIBsource-master (1)\MasterLIBsource-master\ExceptionLib\bin\Debug\EPPlus.xml
+C:\Users\Admin\Downloads\MasterLIBsource-master (1)\MasterLIBsource-master\ExceptionLib\bin\Debug\HelperClassLib.pdb
+C:\Users\Admin\Downloads\MasterLIBsource-master (1)\MasterLIBsource-master\ExceptionLib\bin\Debug\HelperClassLib.xml
+C:\Users\Admin\Downloads\MasterLIBsource-master (1)\MasterLIBsource-master\ExceptionLib\bin\Debug\HelperClassLib.dll.config
+C:\Users\Admin\Downloads\MasterLIBsource-master (1)\MasterLIBsource-master\ExceptionLib\bin\Debug\ExcelDataReader.pdb
+C:\Users\Admin\Downloads\MasterLIBsource-master (1)\MasterLIBsource-master\ExceptionLib\bin\Debug\ExcelDataReader.xml
+C:\Users\Admin\Downloads\MasterLIBsource-master (1)\MasterLIBsource-master\ExceptionLib\bin\Debug\ExcelDataReader.DataSet.pdb
+C:\Users\Admin\Downloads\MasterLIBsource-master (1)\MasterLIBsource-master\ExceptionLib\bin\Debug\ExcelDataReader.DataSet.xml
+C:\Users\Admin\Downloads\MasterLIBsource-master (1)\MasterLIBsource-master\ExceptionLib\bin\Debug\YamlDotNet.xml
+C:\Users\Admin\Downloads\MasterLIBsource-master (1)\MasterLIBsource-master\ExceptionLib\bin\Debug\Newtonsoft.Json.xml
+C:\Users\Admin\Downloads\MasterLIBsource-master (1)\MasterLIBsource-master\ExceptionLib\bin\Debug\System.Memory.xml
+C:\Users\Admin\Downloads\MasterLIBsource-master (1)\MasterLIBsource-master\ExceptionLib\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\Admin\Downloads\MasterLIBsource-master (1)\MasterLIBsource-master\ExceptionLib\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\Admin\Downloads\MasterLIBsource-master (1)\MasterLIBsource-master\ExceptionLib\bin\Debug\System.Buffers.xml
+C:\Users\Admin\Downloads\MasterLIBsource-master (1)\MasterLIBsource-master\ExceptionLib\obj\Debug\ExceptionLib.csproj.AssemblyReference.cache
+C:\Users\Admin\Downloads\MasterLIBsource-master (1)\MasterLIBsource-master\ExceptionLib\obj\Debug\ExceptionLib.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Downloads\MasterLIBsource-master (1)\MasterLIBsource-master\ExceptionLib\obj\Debug\Exceptio.A35C6CE8.Up2Date
+C:\Users\Admin\Downloads\MasterLIBsource-master (1)\MasterLIBsource-master\ExceptionLib\obj\Debug\ExceptionLib.dll
+C:\Users\Admin\Downloads\MasterLIBsource-master (1)\MasterLIBsource-master\ExceptionLib\obj\Debug\ExceptionLib.pdb
+E:\AAA_Final\ExceptionLib\bin\Debug\ExceptionLib.dll
+E:\AAA_Final\ExceptionLib\bin\Debug\ExceptionLib.pdb
+E:\AAA_Final\ExceptionLib\bin\Debug\ExcelDataReader.dll
+E:\AAA_Final\ExceptionLib\bin\Debug\ExcelDataReader.DataSet.dll
+E:\AAA_Final\ExceptionLib\bin\Debug\YamlDotNet.dll
+E:\AAA_Final\ExceptionLib\bin\Debug\Newtonsoft.Json.dll
+E:\AAA_Final\ExceptionLib\bin\Debug\System.Memory.dll
+E:\AAA_Final\ExceptionLib\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+E:\AAA_Final\ExceptionLib\bin\Debug\System.Numerics.Vectors.dll
+E:\AAA_Final\ExceptionLib\bin\Debug\System.Buffers.dll
+E:\AAA_Final\ExceptionLib\bin\Debug\EPPlus.xml
+E:\AAA_Final\ExceptionLib\bin\Debug\HelperClassLib.pdb
+E:\AAA_Final\ExceptionLib\bin\Debug\HelperClassLib.xml
+E:\AAA_Final\ExceptionLib\bin\Debug\HelperClassLib.dll.config
+E:\AAA_Final\ExceptionLib\bin\Debug\ExcelDataReader.pdb
+E:\AAA_Final\ExceptionLib\bin\Debug\ExcelDataReader.xml
+E:\AAA_Final\ExceptionLib\bin\Debug\ExcelDataReader.DataSet.pdb
+E:\AAA_Final\ExceptionLib\bin\Debug\ExcelDataReader.DataSet.xml
+E:\AAA_Final\ExceptionLib\bin\Debug\YamlDotNet.xml
+E:\AAA_Final\ExceptionLib\bin\Debug\Newtonsoft.Json.xml
+E:\AAA_Final\ExceptionLib\bin\Debug\System.Memory.xml
+E:\AAA_Final\ExceptionLib\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+E:\AAA_Final\ExceptionLib\bin\Debug\System.Numerics.Vectors.xml
+E:\AAA_Final\ExceptionLib\bin\Debug\System.Buffers.xml
+E:\AAA_Final\ExceptionLib\obj\Debug\ExceptionLib.csproj.AssemblyReference.cache
+E:\AAA_Final\ExceptionLib\obj\Debug\ExceptionLib.csproj.CoreCompileInputs.cache
+E:\AAA_Final\ExceptionLib\obj\Debug\Exceptio.A35C6CE8.Up2Date
+E:\AAA_Final\ExceptionLib\obj\Debug\ExceptionLib.dll
+E:\AAA_Final\ExceptionLib\obj\Debug\ExceptionLib.pdb

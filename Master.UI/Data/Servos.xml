@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Servos>
+	<Servo MotorName="Spare_X1"/>
+	<Servo MotorName="Spare_X2"/>
+	<Servo MotorName="Spare_X3"/>
+	<Servo MotorName="Spare_X4"/>
+	<Servo MotorName="XTH_P_P_Xaxis_Servo"/>
+	<Servo MotorName="XTH_Inspection_Xaxis_Servo"/>
+	<Servo MotorName="XTH_Inspection_Yaxis_Servo"/>
+	<Servo MotorName="Pressing_Z1axis_Servo"/>
+	<Servo MotorName="Pressing_Z2axis_Servo"/>
+	<Servo MotorName="PeelOff_Servo"/>
+	<Servo MotorName="Shuttling_Servo"/>
+</Servos>

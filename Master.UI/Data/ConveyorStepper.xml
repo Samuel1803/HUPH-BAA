@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ConveyorStepper>
+	<Stepper MotorName="Shuttling_Stepper" ForwardCommand="Tower_Lmp_Rd" ReverseCommand="Tower_Lmp_Grn"
+	 AlarmResetCommand="Tower_Lmp_YW" AlarmSignal="Eme_Button_FB"  />
+	<Stepper MotorName="Conv1_Strm1" ForwardCommand="Tower_Lmp_Rd" ReverseCommand="Tower_Lmp_Grn"
+		  AlarmResetCommand="Tower_Lmp_YW" AlarmSignal="Eme_Button_FB" />
+	<Stepper MotorName="Conv1_Strm2" ForwardCommand="Tower_Lmp_Rd" ReverseCommand="Tower_Lmp_Grn"
+		  AlarmResetCommand="Tower_Lmp_YW" AlarmSignal="Eme_Button_FB" />
+	<Stepper MotorName="Conv1_Strm3" ForwardCommand="Tower_Lmp_Rd" ReverseCommand="Tower_Lmp_Grn"
+		  AlarmResetCommand="Tower_Lmp_YW" AlarmSignal="Eme_Button_FB" />
+	<Stepper MotorName="Conv2_Strm1" ForwardCommand="Tower_Lmp_Rd" ReverseCommand="Tower_Lmp_Grn"
+		  AlarmResetCommand="Tower_Lmp_YW" AlarmSignal="Eme_Button_FB" />
+	<Stepper MotorName="Conv2_Strm2" ForwardCommand="Tower_Lmp_Rd" ReverseCommand="Tower_Lmp_Grn"
+		  AlarmResetCommand="Tower_Lmp_YW" AlarmSignal="Eme_Button_FB" />
+	<Stepper MotorName="Conv2_Strm3" ForwardCommand="Tower_Lmp_Rd" ReverseCommand="Tower_Lmp_Grn"
+		  AlarmResetCommand="Tower_Lmp_YW" AlarmSignal="Eme_Button_FB" />
+	<Stepper MotorName="BypConv1_Strm1" ForwardCommand="Tower_Lmp_Rd" ReverseCommand="Tower_Lmp_Grn"
+		  AlarmResetCommand="Tower_Lmp_YW" AlarmSignal="Eme_Button_FB" />
+	<Stepper MotorName="BypConv1_Strm2" ForwardCommand="Tower_Lmp_Rd" ReverseCommand="Tower_Lmp_Grn"
+		  AlarmResetCommand="Tower_Lmp_YW" AlarmSignal="Eme_Button_FB"  />
+	<Stepper MotorName="BypConv2_Strm1" ForwardCommand="Tower_Lmp_Rd" ReverseCommand="Tower_Lmp_Grn"
+	 AlarmResetCommand="Tower_Lmp_YW" AlarmSignal="Eme_Button_FB" />
+	<Stepper MotorName="BypConv2_Strm2" ForwardCommand="Tower_Lmp_Rd" ReverseCommand="Tower_Lmp_Grn"
+		  AlarmResetCommand="Tower_Lmp_YW" AlarmSignal="Eme_Button_FB"  />
+</ConveyorStepper>

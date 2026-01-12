@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{B3BD75D7-6012-4313-96CC-68748E3E5754}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>Master.Sequences</RootNamespace>
+    <AssemblyName>Master.Sequences</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="AdvMotAPI, Version=2.0.9.4, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\References\AdvMotAPI.dll</HintPath>
+    </Reference>
+    <Reference Include="Card">
+      <HintPath>..\References\Card.dll</HintPath>
+    </Reference>
+    <Reference Include="CardDLL, Version=2.1.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\References\CardDLL.dll</HintPath>
+    </Reference>
+    <Reference Include="CylinderHelperLib">
+      <HintPath>..\References\CylinderHelperLib.dll</HintPath>
+    </Reference>
+    <Reference Include="ExceptionLib">
+      <HintPath>..\References\ExceptionLib.dll</HintPath>
+    </Reference>
+    <Reference Include="HelperClassLib">
+      <HintPath>..\References\HelperClassLib.dll</HintPath>
+    </Reference>
+    <Reference Include="ServoFunctions">
+      <HintPath>..\References\ServoFunctions.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Enums\AE_Parameters.cs" />
+    <Compile Include="Enums\AE_Tossing_Parameters.cs" />
+    <Compile Include="SequenceManager\HomingSequence - Copy.cs" />
+    <Compile Include="SequenceManager\HomingSequence.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="SeqGlobalClass.cs" />
+    <Compile Include="SequenceManager\AutoSequence.cs" />
+    <Compile Include="Class\SFC_PDCA_Data.cs" />
+    <Compile Include="Class\TCPCommon.cs" />
+    <Compile Include="Sequences\Conveyor1Sequence.cs" />
+    <Compile Include="Sequences\XTHInspectionSequence.cs" />
+    <Compile Include="Sequences\XTHLoaderSequence.cs" />
+    <Compile Include="Sequences\RobotSequence.cs" />
+    <Compile Include="Sequences\ShuttleConveyorSequence.cs" />
+    <Compile Include="Sequences\TossingSequence.cs" />
+    <Compile Include="Sequences\Vision.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Master.AlarmHandler\Master.AlarmHandler.csproj">
+      <Project>{8d25bee9-0017-40d1-b3a3-5db8c13d2152}</Project>
+      <Name>Master.AlarmHandler</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Master.Configuration\Master.Configuration.csproj">
+      <Project>{8F03D7F2-5B0D-4E0F-9049-0BCCE89C4C15}</Project>
+      <Name>Master.Configuration</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Master.SharedUtilities\Master.SharedUtilities.csproj">
+      <Project>{F3B92472-4861-451E-BCEA-04F616621262}</Project>
+      <Name>Master.SharedUtilities</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup />
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
